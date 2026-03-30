@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Deutsch Master Studio – Präpositionen & Verben</title>
+<style>
+  :root{
+    --bg:#0b1020;
+    --panel:#131a2e;
+    --panel2:#1a2340;
+    --text:#eef2ff;
+    --muted:#b6c0e3;
+    --accent:#7c9cff;
+    --accent2:#ff6fb5;
+    --ok:#55d6a0;
+    --warn:#ffd166;
+    --danger:#ff7b7b;
+    --shadow:0 20px 50px rgba(0,0,0,.35);
+    --radius:24px;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background:
+      radial-gradient(circle at 10% 20%, rgba(124,156,255,.18), transparent 24%),
+      radial-gradient(circle at 90% 10%, rgba(255,111,181,.15), transparent 22%),
+      radial-gradient(circle at 75% 75%, rgba(85,214,160,.11), transparent 18%),
+      linear-gradient(180deg,#08101f,#10172b 45%, #0d1426);
+    color:var(--text);
+    min-height:100vh;
+  }
+  .wrap{max-width:1440px;margin:auto;padding:28px}
+  .hero{
+    display:grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap:22px;
+    align-items:stretch;
+  }
+  .card{
+    background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+    border:1px solid rgba(255,255,255,.08);
+    box-shadow:var(--shadow);
+    border-radius:var(--radius);
+    backdrop-filter: blur(10px);
+  }
+  .hero-main{padding:28px 28px 22px}
+  .badge{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:8px 12px;border-radius:999px;
+    background:rgba(124,156,255,.14);border:1px solid rgba(124,156,255,.25);
+    color:#dfe7ff;font-size:13px;font-weight:700;letter-spacing:.03em
+  }
+  h1{
+    font-size:clamp(32px,5vw,56px);
+    line-height:1.02;margin:18px 0 12px;
+    letter-spacing:-.03em;
+  }
+  .grad{
+    background:linear-gradient(90deg,#fff,#cfe0ff 35%,#ffbbe0 70%, #fff2b7);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .sub{color:var(--muted);font-size:18px;line-height:1.55;max-width:850px}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px
+  }
+  .stat{
+    padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.04);
+    border:1px solid rgba(255,255,255,.08)
+  }
+  .stat b{display:block;font-size:26px}
+  .hero-side{padding:22px;display:flex;flex-direction:column;gap:14px}
+  .mini{
+    padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.04);
+    border:1px solid rgba(255,255,255,.08)
+  }
+  .mini h3{margin:0 0 8px;font-size:16px}
+  .mini p{margin:0;color:var(--muted);line-height:1.45}
+  .toolbar{
+    margin-top:24px;
+    display:grid;
+    grid-template-columns: 1.2fr .8fr .8fr .8fr auto;
+    gap:12px;
+  }
+  input, select, button, textarea{
+    width:100%;
+    border:none;outline:none;
+    background:#0d1530;color:var(--text);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:16px;padding:14px 16px;font-size:15px;
+  }
+  button{
+    cursor:pointer;font-weight:700;
+    background:linear-gradient(135deg,var(--accent),#8a66ff);
+    transition:transform .15s ease, opacity .15s ease;
+  }
+  button.secondary{
+    background:linear-gradient(135deg,#1e2948,#25345d);
+  }
+  button.pink{background:linear-gradient(135deg,var(--accent2),#ff8c71)}
+  button.green{background:linear-gradient(135deg,#20c997,#57e389)}
+  button:hover{transform:translateY(-1px)}
+  .tabs{
+    display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 16px
+  }
+  .tab{
+    background:#121b36;border:1px solid rgba(255,255,255,.1);
+    color:#dbe5ff;padding:11px 16px;border-radius:999px;cursor:pointer;
+    font-weight:700;
+  }
+  .tab.active{
+    background:linear-gradient(135deg,rgba(124,156,255,.28),rgba(255,111,181,.22));
+    border-color:rgba(255,255,255,.18)
+  }
+  .content-grid{
+    display:grid;grid-template-columns: 1.1fr .9fr;gap:20px;align-items:start
+  }
+  .panel{padding:18px}
+  .panel h2,.panel h3{margin:0 0 8px}
+  .panel p.lead{color:var(--muted);margin:0 0 16px;line-height:1.55}
+  .list{
+    display:grid;gap:12px;max-height:820px;overflow:auto;padding-right:4px
+  }
+  .item{
+    background:linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.02));
+    border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:16px;
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .chip{
+    padding:7px 10px;border-radius:999px;font-size:12px;font-weight:800;
+    letter-spacing:.02em;border:1px solid rgba(255,255,255,.1)
+  }
+  .chip.blue{background:rgba(124,156,255,.16);color:#dbe3ff}
+  .chip.pink{background:rgba(255,111,181,.15);color:#ffd7ea}
+  .chip.green{background:rgba(85,214,160,.14);color:#d8ffef}
+  .chip.yellow{background:rgba(255,209,102,.12);color:#fff0bf}
+  .chip.gray{background:rgba(255,255,255,.08);color:#eff3ff}
+  .bigword{font-size:28px;font-weight:900;letter-spacing:-.02em}
+  .muted{color:var(--muted)}
+  .example{
+    margin-top:10px;padding:12px 14px;border-radius:14px;
+    background:rgba(0,0,0,.18);border-left:4px solid var(--accent2)
+  }
+  .k-grid{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:10px
+  }
+  .flash{
+    min-height:320px;display:flex;flex-direction:column;justify-content:center;align-items:center;
+    text-align:center;padding:24px;position:relative;overflow:hidden
+  }
+  .flash::before{
+    content:"";
+    position:absolute;inset:-30%;
+    background:radial-gradient(circle, rgba(124,156,255,.18), transparent 30%),
+               radial-gradient(circle at 70% 20%, rgba(255,111,181,.16), transparent 24%);
+    filter:blur(20px);pointer-events:none
+  }
+  .flash .front,.flash .back{position:relative;z-index:1}
+  .flash small{color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+  .flash h2{font-size:42px;margin:8px 0 12px}
+  .flash p{font-size:18px;max-width:700px;line-height:1.55}
+  .quiz-choice{
+    text-align:left;padding:13px 16px;border-radius:16px;
+    background:#121b36;border:1px solid rgba(255,255,255,.08);cursor:pointer;margin-top:10px
+  }
+  .quiz-choice.correct{border-color:rgba(85,214,160,.8);background:rgba(85,214,160,.12)}
+  .quiz-choice.wrong{border-color:rgba(255,123,123,.8);background:rgba(255,123,123,.12)}
+  .footer-note{
+    color:#9eadde;font-size:14px;line-height:1.6;margin-top:14px
+  }
+  .progress{
+    height:12px;border-radius:999px;background:#10192f;overflow:hidden;border:1px solid rgba(255,255,255,.08)
+  }
+  .progress > div{height:100%;background:linear-gradient(90deg,var(--accent), var(--accent2), #ffd166)}
+  .sentence-builder{
+    display:grid;gap:12px
+  }
+  .builder-row{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:10px
+  }
+  .result{
+    padding:16px 18px;border-radius:18px;background:#0e1730;border:1px solid rgba(255,255,255,.08);
+    min-height:66px;font-size:18px;line-height:1.6
+  }
+  .pillbar{display:flex;gap:8px;flex-wrap:wrap}
+  .pill{
+    background:#101a34;border:1px solid rgba(255,255,255,.08);padding:8px 12px;border-radius:999px;font-size:13px
+  }
+  .section-title{display:flex;justify-content:space-between;gap:12px;align-items:center}
+  .score{
+    display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.05);padding:8px 12px;border-radius:999px
+  }
+  .hidden{display:none !important}
+  @media (max-width:1080px){
+    .hero,.content-grid{grid-template-columns:1fr}
+    .toolbar{grid-template-columns:1fr 1fr}
+    .builder-row{grid-template-columns:1fr}
+    .k-grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <div class="card hero-main">
+      <div class="badge">✨ Deutsch Master Studio</div>
+      <h1><span class="grad">Präpositionen, Satzbau ve düzensiz fiiller</span><br>tek bir premium çalışma app’inde</h1>
+      <p class="sub">
+        Bu uygulama, yüklediğin PDF’de geçen ana çalışma alanlarını bir araya getirir:
+        <b>Präpositionen + kasus</b>, <b>Verb/Adjektiv/Nomen mit Präpositionen</b>,
+        <b>Dativ/Genitiv özel yapılar</b> ve <b>unregelmäßige Verben</b>.
+        Amaç: ezber değil, sistem kurmak.
+      </p>
+      <div class="hero-stats">
+        <div class="stat"><b id="statEntries">0</b><span class="muted">toplam kayıt</span></div>
+        <div class="stat"><b id="statIrregular">0</b><span class="muted">düzensiz fiil</span></div>
+        <div class="stat"><b id="statPrep">0</b><span class="muted">Präposition bağlantısı</span></div>
+      </div>
+      <div class="toolbar">
+        <input id="searchInput" placeholder="Kelime, fiil, edat, kategori ara… örn: freuen, gegen, Dativ">
+        <select id="typeFilter">
+          <option value="all">Tüm türler</option>
+          <option value="preposition">Sadece Präpositionen</option>
+          <option value="verb">Sadece Verben</option>
+          <option value="adjective">Sadece Adjektive</option>
+          <option value="noun">Sadece Nomen</option>
+          <option value="irregular">Sadece unregelmäßige Verben</option>
+          <option value="special">Sadece özel yapılar</option>
+        </select>
+        <select id="caseFilter">
+          <option value="all">Tüm Kasuslar</option>
+          <option value="Dativ">Dativ</option>
+          <option value="Akkusativ">Akkusativ</option>
+          <option value="Genitiv">Genitiv</option>
+          <option value="Wechsel">Wechselpräposition</option>
+          <option value="Dativ/Genitiv">Dativ/Genitiv</option>
+        </select>
+        <select id="modeFilter">
+          <option value="explorer">Explorer</option>
+          <option value="flashcards">Flashcards</option>
+          <option value="quiz">Quiz</option>
+          <option value="builder">Satzbau</option>
+        </select>
+        <button id="shuffleBtn" class="pink">Karıştır</button>
+      </div>
+    </div>
+
+    <div class="card hero-side">
+      <div class="mini">
+        <h3>Akıllı çalışma mantığı</h3>
+        <p>Önce <b>Explorer</b> ile sistemi gör. Sonra <b>Flashcard</b> ile bağ kur. Ardından <b>Quiz</b> ile aktif hatırlama yap. En son <b>Satzbau</b> bölümünde cümleyi kendin kur.</p>
+      </div>
+      <div class="mini">
+        <h3>Nasıl öğrenilir?</h3>
+        <p>Örneğin <b>sich freuen</b> tek başına değil: <b>sich freuen auf</b> = geleceğe yönelik, <b>sich freuen über</b> = olmuş/olan şey için. Bu app bunu bağlantı halinde gösterir.</p>
+      </div>
+      <div class="mini">
+        <h3>Bugünün hedefi</h3>
+        <p id="dailyHint">10 fiil + 10 irregular verb + 5 örnek cümle. Küçük ama düzenli çalışma uzun vadede daha güçlüdür.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="tabs">
+    <div class="tab active" data-tab="explorer">Explorer</div>
+    <div class="tab" data-tab="flashcards">Flashcards</div>
+    <div class="tab" data-tab="quiz">Quiz Arena</div>
+    <div class="tab" data-tab="builder">Satzbau Lab</div>
+  </div>
+
+  <section id="explorerView" class="content-grid">
+    <div class="card panel">
+      <div class="section-title">
+        <div>
+          <h2>Kelime ve yapı koleksiyonu</h2>
+          <p class="lead">Arama yap, kasusa göre filtrele, türlere ayır. Her kartta mantık, kategori ve örnek birlikte görünür.</p>
+        </div>
+        <div class="score"><span>Görünen kayıt:</span><b id="visibleCount">0</b></div>
+      </div>
+      <div id="list" class="list"></div>
+    </div>
+
+    <div class="card panel">
+      <h2>Kasus Haritası</h2>
+      <p class="lead">Önce büyük resmi gör: hangi edat hangi kasusla gelir?</p>
+      <div class="k-grid" id="prepMap"></div>
+
+      <h3 style="margin-top:18px">Hızlı notlar</h3>
+      <div class="pillbar">
+        <div class="pill">auf + Akk = hedef / yön / beklenti</div>
+        <div class="pill">über = çoğu zaman konu veya duygu</div>
+        <div class="pill">um = nesne, mücadele, konu merkezi</div>
+        <div class="pill">mit = partner / beraberlik</div>
+        <div class="pill">von = kaynak / içerik / çıkış noktası</div>
+        <div class="pill">zu = hedef / sonuç / amaç</div>
+      </div>
+
+      <div class="footer-note">
+        İpucu: “Präposition + anlam alanı” ezberlemek, tek tek liste ezberlemekten daha güçlüdür.
+        Örneğin <b>für</b> çoğu zaman destek, amaç, lehine olma hissi taşır; <b>gegen</b> ise karşıtlık veya savunma.
+      </div>
+    </div>
+  </section>
+
+  <section id="flashcardsView" class="hidden content-grid">
+    <div class="card panel">
+      <div class="flash" id="flashCard">
+        <div class="front">
+          <small id="flashLabel">Verben mit Präposition</small>
+          <h2 id="flashTitle">sich freuen</h2>
+          <p id="flashFrontText">Bu kartın arkasında hangi edatla kullanıldığı ve kısa mantığı var.</p>
+        </div>
+      </div>
+      <div class="toolbar" style="grid-template-columns:1fr 1fr 1fr; margin-top:16px">
+        <button id="flipBtn">Çevir</button>
+        <button id="prevFlash" class="secondary">Önceki</button>
+        <button id="nextFlash" class="green">Sonraki</button>
+      </div>
+    </div>
+    <div class="card panel">
+      <h2>Aktif tekrar notu</h2>
+      <p class="lead">Kartı çevirmeden önce sesli söyle: “Bu yapı hangi edatla gidiyordu? Hangi durumdu? Ne anlama geliyordu?”</p>
+      <div id="flashMeta" class="list" style="max-height:420px"></div>
+    </div>
+  </section>
+
+  <section id="quizView" class="hidden content-grid">
+    <div class="card panel">
+      <div class="section-title">
+        <div>
+          <h2>Quiz Arena</h2>
+          <p class="lead">Her turda doğru edatı ya da doğru çekimi bul. Yanlış yaptıklarını tekrar görmek için karıştırabilirsin.</p>
+        </div>
+        <div class="score">Skor: <b id="quizScore">0</b>/<span id="quizAsked">0</span></div>
+      </div>
+      <div class="progress"><div id="quizProgress" style="width:0%"></div></div>
+      <div id="quizBox" style="margin-top:18px"></div>
+      <div class="toolbar" style="grid-template-columns:1fr 1fr; margin-top:16px">
+        <button id="newQuizBtn" class="pink">Yeni Soru</button>
+        <button id="resetQuizBtn" class="secondary">Skoru Sıfırla</button>
+      </div>
+    </div>
+    <div class="card panel">
+      <h2>Quiz stratejisi</h2>
+      <p class="lead">Önce soruyu çöz. Sonra cevabı sadece bakma; neden o edat/kasus olduğunu da söyle.</p>
+      <div class="pillbar">
+        <div class="pill">sich interessieren → für</div>
+        <div class="pill">warten → auf</div>
+        <div class="pill">träumen → von</div>
+        <div class="pill">süchtig → nach</div>
+        <div class="pill">abhängig → von</div>
+        <div class="pill">stolz → auf</div>
+      </div>
+      <div class="footer-note">İleri seviye hedef: Sadece cevabı değil, aynı edat grubundan üç yapı daha söyle.</div>
+    </div>
+  </section>
+
+  <section id="builderView" class="hidden content-grid">
+    <div class="card panel">
+      <h2>Satzbau Lab</h2>
+      <p class="lead">Kendi örnek cümleni kur. Bu bölüm, edatlı yapıları cümle içinde oturtmak için tasarlandı.</p>
+      <div class="sentence-builder">
+        <div class="builder-row">
+          <select id="sbSubject"></select>
+          <select id="sbVerb"></select>
+          <select id="sbExtra"></select>
+        </div>
+        <div class="builder-row">
+          <input id="sbObject" placeholder="Nesne / konu / kişi yaz. örn: die Prüfung, meine Zukunft, das Problem">
+          <input id="sbTime" placeholder="Zaman öğesi. örn: heute, morgen, seit einem Jahr">
+          <input id="sbPlace" placeholder="Yer öğesi. örn: in der Schule, bei der Arbeit">
+        </div>
+        <button id="buildBtn" class="green">Cümleyi üret</button>
+        <div class="result" id="sentenceOut">Burada cümlen oluşacak.</div>
+        <div class="result" id="sentenceExplain" style="font-size:15px;color:var(--muted)">Açıklama burada görünecek.</div>
+      </div>
+    </div>
+    <div class="card panel">
+      <h2>Hazır kalıplar</h2>
+      <p class="lead">Sık kullanılan edatlı yapılardan seç, mantığı gör, kendi cümlene dönüştür.</p>
+      <div id="patternList" class="list" style="max-height:650px"></div>
+    </div>
+  </section>
+</div>
+
+<script>
+const prepositionGroups = [
+  {type:'preposition', title:'Dativ Präpositionen', case:'Dativ', entries:['ab','aus','bei','mit','nach','seit','von','zu','zufolge','zuliebe','entgegen','entsprechend','gegenüber','gemäß','laut','trotz','während','wegen','dank','mangels'], note:'Bazıları yazı dilinde Genitiv ile de görülebilir.'},
+  {type:'preposition', title:'Akkusativ Präpositionen', case:'Akkusativ', entries:['bis','durch','für','gegen','ohne','um','entlang','lang'], note:'entlang çoğunlukla sonda kullanılır.'},
+  {type:'preposition', title:'Wechselpräpositionen', case:'Wechsel', entries:['an','auf','hinter','in','neben','über','unter','vor','zwischen'], note:'hareket/yön = Akkusativ, konum/durum = Dativ'},
+  {type:'preposition', title:'Genitiv Präpositionen', case:'Genitiv', entries:['angesichts','anhand','anlässlich','anstatt','aufgrund','außerhalb','bezüglich','binnen','diesseits','hinsichtlich','infolge','innerhalb','jenseits','kraft','mithilfe','mittels','oberhalb','seitens','trotz','ungeachtet','unterhalb','unweit','vonseiten','während','wegen','zugunsten','zuungunsten','zwecks'], note:'Bazıları günlük dilde Dativ ile de duyulabilir.'}
+];
+
+const lexicalData = [
+  // mit Akk
+  {type:'verb', word:'achten', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'dikkat etmek / önem vermek', example:'Achte auf die Details.'},
+  {type:'verb', word:'antworten', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'bir şeye cevap vermek', example:'Er antwortet auf die Frage.'},
+  {type:'verb', word:'aufpassen', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'dikkat etmek', example:'Pass auf den Verkehr auf.'},
+  {type:'verb', word:'sich bewerben', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'bir şeye başvurmak', example:'Ich bewerbe mich auf die Stelle.'},
+  {type:'verb', word:'sich beziehen', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'atıfta bulunmak', example:'Der Text bezieht sich auf das Thema.'},
+  {type:'adjective', word:'eifersüchtig', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'kıskanç', example:'Er ist auf seinen Bruder eifersüchtig.'},
+  {type:'verb', word:'sich einigen', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'üzerinde anlaşmak', example:'Wir einigen uns auf einen Termin.'},
+  {type:'verb', word:'sich einstellen', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'kendini hazırlamak / alışmak', example:'Du musst dich auf Veränderungen einstellen.'},
+  {type:'verb', word:'hören', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'bir şeye kulak vermek / bırakmak (bağlama göre)', example:'Hör auf die Lehrerin.'},
+  {type:'verb', word:'sich konzentrieren', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'konsantre olmak', example:'Ich konzentriere mich auf die Prüfung.'},
+  {type:'adjective', word:'konzentriert', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'odaklanmış', example:'Sie ist auf ihre Arbeit konzentriert.'},
+  {type:'adjective', word:'neidisch', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'haset / imrenen', example:'Er ist auf ihren Erfolg neidisch.'},
+  {type:'verb', word:'reagieren', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'tepki vermek', example:'Wie reagierst du auf Kritik?'},
+  {type:'verb', word:'schießen', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'hedefe ateş etmek', example:'Er schießt auf das Tor.'},
+  {type:'verb', word:'schimpfen', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'azarlamak', example:'Die Mutter schimpft auf den Sohn.'},
+  {type:'adjective', word:'stolz', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'gururlu', example:'Ich bin auf dich stolz.'},
+  {type:'verb', word:'sich umstellen', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'uyum sağlamak', example:'Sie stellt sich auf die neue Situation um.'},
+  {type:'verb', word:'verzichten', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'vazgeçmek', example:'Ich verzichte auf Zucker.'},
+  {type:'noun', word:'der Verzicht', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'vazgeçiş', example:'Der Verzicht auf Fleisch fällt ihm schwer.'},
+  {type:'verb', word:'wirken', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'etki etmek', example:'Musik wirkt auf mich beruhigend.'},
+  {type:'adjective', word:'wütend', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'birine kızgın', example:'Sie ist auf ihn wütend.'},
+  {type:'verb', word:'zielen', prep:'auf', case:'Akkusativ', group:'Fokus', meaning:'hedeflemek', example:'Die Maßnahme zielt auf bessere Ergebnisse.'},
+
+  {type:'verb', word:'sich freuen', prep:'auf', case:'Akkusativ', group:'Zukunft', meaning:'gelecekte olacak bir şeyi dört gözle beklemek', example:'Ich freue mich auf den Urlaub.'},
+  {type:'noun', word:'die Freude', prep:'auf', case:'Akkusativ', group:'Zukunft', meaning:'geleceğe dönük sevinç', example:'Die Freude auf das Wiedersehen ist groß.'},
+  {type:'verb', word:'hoffen', prep:'auf', case:'Akkusativ', group:'Zukunft', meaning:'ummak', example:'Wir hoffen auf gutes Wetter.'},
+  {type:'noun', word:'die Hoffnung', prep:'auf', case:'Akkusativ', group:'Zukunft', meaning:'umut', example:'Die Hoffnung auf Erfolg bleibt.'},
+  {type:'adjective', word:'neugierig', prep:'auf', case:'Akkusativ', group:'Zukunft', meaning:'meraklı', example:'Ich bin auf das Ergebnis neugierig.'},
+  {type:'adjective', word:'gespannt', prep:'auf', case:'Akkusativ', group:'Zukunft', meaning:'merak içinde / heyecanlı', example:'Wir sind auf morgen gespannt.'},
+  {type:'verb', word:'warten', prep:'auf', case:'Akkusativ', group:'Zukunft', meaning:'beklemek', example:'Ich warte auf den Bus.'},
+  {type:'verb', word:'sich vorbereiten', prep:'auf', case:'Akkusativ', group:'Zukunft', meaning:'hazırlanmak', example:'Er bereitet sich auf die Prüfung vor.'},
+
+  {type:'verb', word:'sich bedanken', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'teşekkür etmek', example:'Ich bedanke mich für deine Hilfe.'},
+  {type:'noun', word:'der Dank', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'teşekkür', example:'Vielen Dank für Ihre Unterstützung.'},
+  {type:'verb', word:'danken', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'teşekkür etmek', example:'Wir danken dir für alles.'},
+  {type:'verb', word:'demonstrieren', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'lehine gösteri yapmak', example:'Sie demonstrieren für mehr Rechte.'},
+  {type:'noun', word:'die Demonstration', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'lehine gösteri', example:'Die Demonstration für Frieden beginnt.'},
+  {type:'verb', word:'sich eignen', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'uygun olmak', example:'Das eignet sich für Kinder.'},
+  {type:'adjective', word:'geeignet', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'uygun', example:'Diese Methode ist für Anfänger geeignet.'},
+  {type:'verb', word:'sich einsetzen', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'bir şey için çaba göstermek', example:'Er setzt sich für die Umwelt ein.'},
+  {type:'verb', word:'sich engagieren', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'aktif çaba göstermek', example:'Sie engagiert sich für soziale Projekte.'},
+  {type:'noun', word:'das Engagement', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'adanmışlık', example:'Sein Engagement für Kinder ist groß.'},
+  {type:'verb', word:'sich entscheiden', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'lehine karar vermek', example:'Ich entscheide mich für diese Lösung.'},
+  {type:'noun', word:'die Entscheidung', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'lehine karar', example:'Die Entscheidung für den Umzug fiel schwer.'},
+  {type:'verb', word:'sich entschuldigen', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'özür dilemek', example:'Er entschuldigt sich für den Fehler.'},
+  {type:'noun', word:'die Entschuldigung', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'özür', example:'Danke für die Entschuldigung.'},
+  {type:'verb', word:'halten', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'birini/bir şeyi ... olarak görmek', example:'Ich halte ihn für klug.'},
+  {type:'verb', word:'sich interessieren', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'ilgilenmek', example:'Sie interessiert sich für Musik.'},
+  {type:'verb', word:'kämpfen', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'bir şey için mücadele etmek', example:'Wir kämpfen für Gerechtigkeit.'},
+  {type:'noun', word:'der Kampf', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'uğruna mücadele', example:'Der Kampf für Freiheit dauert an.'},
+  {type:'verb', word:'sich rächen', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'bir şeyin intikamını almak', example:'Er rächt sich für die Demütigung.'},
+  {type:'noun', word:'die Rache', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'intikam', example:'Die Rache für den Verrat kam spät.'},
+  {type:'verb', word:'sorgen', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'sağlamak / ilgilenmek', example:'Die Eltern sorgen für ihre Kinder.'},
+  {type:'noun', word:'die Sorge', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'sorumluluk / bakım', example:'Die Sorge für andere kostet Kraft.'},
+  {type:'noun', word:'die Stimme', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'lehine oy', example:'Eine Stimme für die Reform.'},
+  {type:'adjective', word:'verantwortlich', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'sorumlu', example:'Wer ist für das Projekt verantwortlich?'},
+  {type:'noun', word:'die Verantwortung', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'sorumluluk', example:'Die Verantwortung für das Team ist groß.'},
+  {type:'verb', word:'werben', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'reklam yapmak / savunmak', example:'Die Kampagne wirbt für Gesundheit.'},
+  {type:'noun', word:'die Werbung', prep:'für', case:'Akkusativ', group:'Zielobjekt', meaning:'reklam', example:'Die Werbung für das Produkt läuft.'},
+
+  {type:'verb', word:'sich entscheiden', prep:'gegen', case:'Akkusativ', group:'Ablehnung', meaning:'aleyhine / karşı karar vermek', example:'Sie entschied sich gegen das Angebot.'},
+  {type:'verb', word:'kämpfen', prep:'gegen', case:'Akkusativ', group:'Ablehnung', meaning:'karşı mücadele etmek', example:'Wir kämpfen gegen die Krankheit.'},
+  {type:'noun', word:'der Kampf', prep:'gegen', case:'Akkusativ', group:'Ablehnung', meaning:'karşı mücadele', example:'Der Kampf gegen Armut ist wichtig.'},
+  {type:'adjective', word:'immun', prep:'gegen', case:'Akkusativ', group:'Ablehnung', meaning:'bağışık', example:'Er ist gegen Grippe immun.'},
+  {type:'verb', word:'protestieren', prep:'gegen', case:'Akkusativ', group:'Ablehnung', meaning:'itiraz etmek', example:'Die Leute protestieren gegen die Entscheidung.'},
+  {type:'noun', word:'der Protest', prep:'gegen', case:'Akkusativ', group:'Ablehnung', meaning:'protesto', example:'Der Protest gegen das Gesetz wächst.'},
+  {type:'verb', word:'demonstrieren', prep:'gegen', case:'Akkusativ', group:'Ablehnung', meaning:'karşı gösteri yapmak', example:'Sie demonstrieren gegen Gewalt.'},
+  {type:'noun', word:'die Demonstration', prep:'gegen', case:'Akkusativ', group:'Ablehnung', meaning:'karşı gösteri', example:'Die Demonstration gegen Krieg war groß.'},
+  {type:'verb', word:'stimmen', prep:'gegen', case:'Akkusativ', group:'Ablehnung', meaning:'karşı oy kullanmak', example:'Viele stimmten gegen den Plan.'},
+  {type:'noun', word:'die Stimme', prep:'gegen', case:'Akkusativ', group:'Ablehnung', meaning:'aleyhte oy', example:'Eine Stimme gegen das Projekt.'},
+  {type:'verb', word:'sich verteidigen', prep:'gegen', case:'Akkusativ', group:'Ablehnung', meaning:'kendini savunmak', example:'Er verteidigt sich gegen die Vorwürfe.'},
+  {type:'noun', word:'die Verteidigung', prep:'gegen', case:'Akkusativ', group:'Ablehnung', meaning:'savunma', example:'Die Verteidigung gegen Angriffe ist teuer.'},
+  {type:'verb', word:'verstoßen', prep:'gegen', case:'Akkusativ', group:'Ablehnung', meaning:'ihlal etmek', example:'Das verstößt gegen die Regeln.'},
+  {type:'noun', word:'der Verstoß', prep:'gegen', case:'Akkusativ', group:'Ablehnung', meaning:'ihlal', example:'Ein Verstoß gegen die Ordnung.'},
+  {type:'verb', word:'sich wehren', prep:'gegen', case:'Akkusativ', group:'Ablehnung', meaning:'kendini savunmak / direnmek', example:'Sie wehrt sich gegen Ungerechtigkeit.'},
+
+  // über
+  {type:'verb', word:'sich ärgern', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'canı sıkılmak', example:'Ich ärgere mich über den Lärm.'},
+  {type:'adjective', word:'ärgerlich', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'kızgın / sinirli', example:'Er ist über die Verspätung ärgerlich.'},
+  {type:'noun', word:'der Ärger', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'sinir / kızgınlık', example:'Der Ärger über die Situation bleibt.'},
+  {type:'verb', word:'sich aufregen', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'sinirlenmek', example:'Reg dich nicht über Kleinigkeiten auf.'},
+  {type:'adjective', word:'aufgeregt', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'heyecanlı / telaşlı', example:'Sie ist über die Nachricht aufgeregt.'},
+  {type:'noun', word:'die Aufregung', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'heyecan / gerginlik', example:'Die Aufregung über das Ergebnis war groß.'},
+  {type:'verb', word:'sich beklagen', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'şikayet etmek', example:'Er beklagt sich über den Lärm.'},
+  {type:'adjective', word:'entsetzt', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'dehşete düşmüş', example:'Alle waren über den Vorfall entsetzt.'},
+  {type:'noun', word:'das Entsetzen', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'dehşet', example:'Das Entsetzen über die Tat war groß.'},
+  {type:'verb', word:'sich freuen', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'şimdiki/olmuş bir şeye sevinmek', example:'Ich freue mich über das Geschenk.'},
+  {type:'adjective', word:'froh', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'memnun', example:'Wir sind über die Hilfe froh.'},
+  {type:'adjective', word:'glücklich', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'mutlu', example:'Sie ist über die Nachricht glücklich.'},
+  {type:'noun', word:'das Glück', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'mutluluk', example:'Das Glück über den Sieg war sichtbar.'},
+  {type:'verb', word:'klagen', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'şikayet etmek', example:'Er klagt über Rückenschmerzen.'},
+  {type:'noun', word:'die Klage', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'şikayet', example:'Die Klage über den Service ist bekannt.'},
+  {type:'verb', word:'lachen', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'gülmek', example:'Wir lachen über den Witz.'},
+  {type:'verb', word:'spotten', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'alay etmek', example:'Man spottet über ihn.'},
+  {type:'noun', word:'der Spott', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'alay', example:'Der Spott über seine Idee verletzte ihn.'},
+  {type:'verb', word:'staunen', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'şaşırmak', example:'Ich staune über ihre Ruhe.'},
+  {type:'noun', word:'das Erstaunen', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'şaşkınlık', example:'Das Erstaunen über den Preis war groß.'},
+  {type:'verb', word:'streiten', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'bir konu hakkında tartışmak', example:'Sie streiten über Geld.'},
+  {type:'noun', word:'der Streit', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'tartışma', example:'Der Streit über Politik endete schlecht.'},
+  {type:'adjective', word:'traurig', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'üzgün', example:'Ich bin über die Nachricht traurig.'},
+  {type:'noun', word:'die Trauer', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'yas / üzüntü', example:'Die Trauer über den Verlust war tief.'},
+  {type:'verb', word:'weinen', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'ağlamak', example:'Das Kind weint über die schlechte Note.'},
+  {type:'verb', word:'sich wundern', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'şaşırmak', example:'Ich wundere mich über sein Verhalten.'},
+  {type:'noun', word:'die Verwunderung', prep:'über', case:'Akkusativ', group:'Thema: emotional', meaning:'hayret', example:'Die Verwunderung über das Ergebnis war groß.'},
+
+  {type:'verb', word:'berichten', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'hakkında rapor etmek', example:'Die Zeitung berichtet über das Ereignis.'},
+  {type:'noun', word:'der Bericht', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'rapor', example:'Der Bericht über den Unfall liegt vor.'},
+  {type:'verb', word:'sich beschweren', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'şikayette bulunmak', example:'Sie beschwert sich über den Lärm.'},
+  {type:'noun', word:'die Beschwerde', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'şikayet', example:'Die Beschwerde über den Dienst war berechtigt.'},
+  {type:'verb', word:'debattieren', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'münazara etmek', example:'Die Politiker debattieren über Reformen.'},
+  {type:'noun', word:'die Debatte', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'tartışma', example:'Die Debatte über Energie dauert an.'},
+  {type:'verb', word:'diskutieren', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'tartışmak', example:'Wir diskutieren über das Problem.'},
+  {type:'noun', word:'die Diskussion', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'tartışma', example:'Die Diskussion über Bildung war lebhaft.'},
+  {type:'verb', word:'sich informieren', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'bilgi edinmek', example:'Ich informiere mich über das Studium.'},
+  {type:'noun', word:'die Information', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'bilgi', example:'Die Information über die Prüfung ist wichtig.'},
+  {type:'verb', word:'nachdenken', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'üzerinde düşünmek', example:'Denk über den Vorschlag nach.'},
+  {type:'verb', word:'reden', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'hakkında konuşmak', example:'Wir reden über die Zukunft.'},
+  {type:'noun', word:'die Rede', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'konuşma', example:'Die Rede über Europa war lang.'},
+  {type:'verb', word:'sprechen', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'hakkında konuşmak', example:'Sie sprechen über Arbeit.'},
+  {type:'noun', word:'das Gespräch', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'konuşma', example:'Das Gespräch über die Kosten war schwierig.'},
+  {type:'verb', word:'sich unterhalten', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'sohbet etmek', example:'Wir unterhalten uns über Filme.'},
+  {type:'noun', word:'die Unterhaltung', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'sohbet', example:'Die Unterhaltung über das Projekt dauerte lange.'},
+  {type:'verb', word:'wissen', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'hakkında bilgi sahibi olmak', example:'Was weißt du über Deutschland?'},
+  {type:'noun', word:'das Wissen', prep:'über', case:'Akkusativ', group:'Thema: sachlich', meaning:'bilgi', example:'Sein Wissen über Geschichte ist groß.'},
+
+  // um
+  {type:'verb', word:'sich ängstigen', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'bir şey için kaygılanmak', example:'Sie ängstigt sich um ihr Kind.'},
+  {type:'noun', word:'die Angst', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'bir şey için korku', example:'Die Angst um die Familie war groß.'},
+  {type:'verb', word:'sich bemühen', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'çabalamak', example:'Er bemüht sich um eine Lösung.'},
+  {type:'noun', word:'das Bemühen', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'çaba', example:'Das Bemühen um Frieden dauert an.'},
+  {type:'verb', word:'sich bewerben', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'bir şey için başvurmak', example:'Ich bewerbe mich um die Stelle.'},
+  {type:'noun', word:'die Bewerbung', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'başvuru', example:'Die Bewerbung um den Job ist raus.'},
+  {type:'verb', word:'bitten', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'rica etmek', example:'Ich bitte um Hilfe.'},
+  {type:'noun', word:'die Bitte', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'rica', example:'Seine Bitte um Unterstützung war ehrlich.'},
+  {type:'special', word:'es geht', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'konu şu / mesele şu', example:'Es geht um unsere Zukunft.'},
+  {type:'special', word:'es handelt sich', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'söz konusu olan', example:'Es handelt sich um ein Missverständnis.'},
+  {type:'verb', word:'kämpfen', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'bir şey için savaşmak', example:'Sie kämpfen um den Sieg.'},
+  {type:'verb', word:'sich kümmern', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'ilgilenmek', example:'Ich kümmere mich um die Kinder.'},
+  {type:'verb', word:'sich sorgen', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'endişe etmek', example:'Wir sorgen uns um dich.'},
+  {type:'noun', word:'die Sorge', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'endişe', example:'Die Sorge um das Geld wächst.'},
+  {type:'verb', word:'spielen', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'bir şey için oynamak', example:'Sie spielen um den Pokal.'},
+  {type:'noun', word:'das Spiel', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'uğruna oyun', example:'Das Spiel um Platz eins ist spannend.'},
+  {type:'verb', word:'streiten', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'uğruna kavga etmek', example:'Die Brüder streiten um das Geld.'},
+  {type:'verb', word:'wetten', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'bir şey üzerine iddiaya girmek', example:'Wir wetten um eine Pizza.'},
+  {type:'noun', word:'die Wette', prep:'um', case:'Akkusativ', group:'Objekt mit Intensität', meaning:'iddiaya konu olan şey', example:'Die Wette um das Ergebnis läuft.'},
+
+  // mit dativ / aus / bei / mit / nach / von / vor / zu etc.
+  {type:'verb', word:'bestehen', prep:'aus', case:'Dativ', group:'Herkunft / Bestandteile', meaning:'oluşmak', example:'Das Haus besteht aus Holz.'},
+  {type:'verb', word:'sich ergeben', prep:'aus', case:'Dativ', group:'Herkunft / Bestandteile', meaning:'bundan çıkmak / sonuçlanmak', example:'Daraus ergibt sich ein Problem.'},
+  {type:'verb', word:'entstehen', prep:'aus', case:'Dativ', group:'Herkunft / Bestandteile', meaning:'-den doğmak', example:'Aus dem Konflikt entstand Chaos.'},
+  {type:'noun', word:'die Entstehung', prep:'aus', case:'Dativ', group:'Herkunft / Bestandteile', meaning:'oluşum', example:'Die Entstehung aus Lava ist selten.'},
+  {type:'verb', word:'stammen', prep:'aus', case:'Dativ', group:'Herkunft / Bestandteile', meaning:'-den gelmek', example:'Ich stamme aus der Türkei.'},
+  {type:'verb', word:'übersetzen', prep:'aus', case:'Dativ', group:'Herkunft / Bestandteile', meaning:'bir dilden çevirmek', example:'Er übersetzt aus dem Deutschen.'},
+  {type:'noun', word:'die Übersetzung', prep:'aus', case:'Dativ', group:'Herkunft / Bestandteile', meaning:'kaynak dilden çeviri', example:'Die Übersetzung aus dem Türkischen ist gut.'},
+  {type:'verb', word:'sich zusammensetzen', prep:'aus', case:'Dativ', group:'Herkunft / Bestandteile', meaning:'oluşmak', example:'Das Team setzt sich aus Experten zusammen.'},
+  {type:'noun', word:'die Zusammensetzung', prep:'aus', case:'Dativ', group:'Herkunft / Bestandteile', meaning:'bileşim', example:'Die Zusammensetzung aus Wasser und Salz.'},
+
+  {type:'verb', word:'anrufen', prep:'bei', case:'Dativ', group:'Person / Institution', meaning:'bir yerde/kişide aramak', example:'Ich rufe bei der Firma an.'},
+  {type:'noun', word:'der Anruf', prep:'bei', case:'Dativ', group:'Person / Institution', meaning:'telefon araması', example:'Der Anruf bei der Praxis war nötig.'},
+  {type:'verb', word:'arbeiten', prep:'bei', case:'Dativ', group:'Person / Institution', meaning:'bir yerde çalışmak', example:'Sie arbeitet bei Siemens.'},
+  {type:'noun', word:'die Arbeit', prep:'bei', case:'Dativ', group:'Person / Institution', meaning:'bir kurumda çalışma', example:'Die Arbeit bei der Bank ist stressig.'},
+  {type:'verb', word:'sich bedanken', prep:'bei', case:'Dativ', group:'Person / Institution', meaning:'birine teşekkür etmek', example:'Ich bedanke mich bei meiner Lehrerin.'},
+  {type:'adjective', word:'bekannt', prep:'bei', case:'Dativ', group:'Person / Institution', meaning:'tanınmış', example:'Er ist bei den Studenten bekannt.'},
+  {type:'verb', word:'sich beklagen', prep:'bei', case:'Dativ', group:'Person / Institution', meaning:'birine şikayet etmek', example:'Sie beklagt sich beim Chef.'},
+  {type:'adjective', word:'beliebt', prep:'bei', case:'Dativ', group:'Person / Institution', meaning:'sevilen', example:'Das Café ist bei Jugendlichen beliebt.'},
+  {type:'verb', word:'sich beschweren', prep:'bei', case:'Dativ', group:'Person / Institution', meaning:'bir kuruma/kişiye şikayet etmek', example:'Ich beschwere mich bei der Hotline.'},
+  {type:'noun', word:'die Beschwerde', prep:'bei', case:'Dativ', group:'Person / Institution', meaning:'bir kuruma/kişiye şikayet', example:'Die Beschwerde bei der Firma half.'},
+  {type:'verb', word:'sich bewerben', prep:'bei', case:'Dativ', group:'Person / Institution', meaning:'bir şirkete başvurmak', example:'Er bewirbt sich bei einer großen Firma.'},
+  {type:'noun', word:'die Bewerbung', prep:'bei', case:'Dativ', group:'Person / Institution', meaning:'bir kuruma başvuru', example:'Die Bewerbung bei Bosch ist fertig.'},
+  {type:'verb', word:'sich entschuldigen', prep:'bei', case:'Dativ', group:'Person / Institution', meaning:'birinden özür dilemek', example:'Sie entschuldigt sich bei ihm.'},
+  {type:'noun', word:'die Entschuldigung', prep:'bei', case:'Dativ', group:'Person / Institution', meaning:'birine özür', example:'Die Entschuldigung bei der Kollegin war wichtig.'},
+  {type:'verb', word:'sich erkundigen', prep:'bei', case:'Dativ', group:'Person / Institution', meaning:'birine danışmak / sormak', example:'Ich erkundige mich beim Amt.'},
+  {type:'verb', word:'sich informieren', prep:'bei', case:'Dativ', group:'Person / Institution', meaning:'birinden bilgi almak', example:'Er informiert sich bei der Lehrerin.'},
+
+  {type:'verb', word:'sich auseinandersetzen', prep:'mit', case:'Dativ', group:'Partner', meaning:'bir şeyle/yapıyla yüzleşmek, uğraşmak', example:'Wir setzen uns mit dem Thema auseinander.'},
+  {type:'noun', word:'die Auseinandersetzung', prep:'mit', case:'Dativ', group:'Partner', meaning:'uğraş / yüzleşme', example:'Die Auseinandersetzung mit der Sprache ist wichtig.'},
+  {type:'verb', word:'debattieren', prep:'mit', case:'Dativ', group:'Partner', meaning:'biriyle tartışmak', example:'Ich debattiere mit meinem Freund.'},
+  {type:'noun', word:'die Debatte', prep:'mit', case:'Dativ', group:'Partner', meaning:'biriyle tartışma', example:'Die Debatte mit dem Lehrer war spannend.'},
+  {type:'verb', word:'diskutieren', prep:'mit', case:'Dativ', group:'Partner', meaning:'biriyle tartışmak', example:'Sie diskutiert mit ihrer Mutter.'},
+  {type:'noun', word:'die Diskussion', prep:'mit', case:'Dativ', group:'Partner', meaning:'karşılıklı tartışma', example:'Die Diskussion mit dem Team dauert.'},
+  {type:'verb', word:'sich einigen', prep:'mit', case:'Dativ', group:'Partner', meaning:'biriyle anlaşmak', example:'Wir einigen uns mit dem Kunden.'},
+  {type:'noun', word:'die Einigung', prep:'mit', case:'Dativ', group:'Partner', meaning:'uzlaşma', example:'Die Einigung mit der Firma ist da.'},
+  {type:'adjective', word:'befreundet', prep:'mit', case:'Dativ', group:'Partner', meaning:'arkadaş', example:'Ich bin mit ihm befreundet.'},
+  {type:'noun', word:'die Freundschaft', prep:'mit', case:'Dativ', group:'Partner', meaning:'arkadaşlık', example:'Die Freundschaft mit ihr ist alt.'},
+  {type:'verb', word:'kämpfen', prep:'mit', case:'Dativ', group:'Partner', meaning:'biriyle birlikte savaşmak / mücadele etmek', example:'Er kämpft mit seinem Bruder zusammen.'},
+  {type:'noun', word:'der Kampf', prep:'mit', case:'Dativ', group:'Partner', meaning:'birlikte mücadele', example:'Der Kampf mit Verbündeten ging weiter.'},
+  {type:'verb', word:'reden', prep:'mit', case:'Dativ', group:'Partner', meaning:'biriyle konuşmak', example:'Ich rede mit meiner Lehrerin.'},
+  {type:'verb', word:'schimpfen', prep:'mit', case:'Dativ', group:'Partner', meaning:'biriyle sert konuşmak', example:'Er schimpft mit dem Kind.'},
+  {type:'verb', word:'spielen', prep:'mit', case:'Dativ', group:'Partner', meaning:'biriyle oynamak', example:'Das Kind spielt mit dem Hund.'},
+  {type:'noun', word:'das Spiel', prep:'mit', case:'Dativ', group:'Partner', meaning:'birlikte oyun', example:'Das Spiel mit Freunden macht Spaß.'},
+  {type:'verb', word:'sprechen', prep:'mit', case:'Dativ', group:'Partner', meaning:'biriyle konuşmak', example:'Sprich mit dem Arzt.'},
+  {type:'noun', word:'das Gespräch', prep:'mit', case:'Dativ', group:'Partner', meaning:'karşılıklı konuşma', example:'Das Gespräch mit dem Chef war kurz.'},
+  {type:'verb', word:'streiten', prep:'mit', case:'Dativ', group:'Partner', meaning:'biriyle tartışmak', example:'Sie streitet mit ihrem Mann.'},
+  {type:'noun', word:'der Streit', prep:'mit', case:'Dativ', group:'Partner', meaning:'birisiyle kavga', example:'Der Streit mit dem Nachbarn dauert an.'},
+  {type:'verb', word:'telefonieren', prep:'mit', case:'Dativ', group:'Partner', meaning:'telefonda konuşmak', example:'Ich telefoniere mit meiner Schwester.'},
+  {type:'noun', word:'das Telefonat', prep:'mit', case:'Dativ', group:'Partner', meaning:'telefon görüşmesi', example:'Das Telefonat mit dem Kunden war freundlich.'},
+  {type:'verb', word:'sich unterhalten', prep:'mit', case:'Dativ', group:'Partner', meaning:'sohbet etmek', example:'Wir unterhalten uns mit den Nachbarn.'},
+  {type:'noun', word:'die Unterhaltung', prep:'mit', case:'Dativ', group:'Partner', meaning:'sohbet', example:'Die Unterhaltung mit ihr war nett.'},
+  {type:'verb', word:'sich vertragen', prep:'mit', case:'Dativ', group:'Partner', meaning:'iyi geçinmek', example:'Ich vertrage mich mit allen.'},
+  {type:'adjective', word:'verheiratet', prep:'mit', case:'Dativ', group:'Partner', meaning:'evli', example:'Sie ist mit einem Arzt verheiratet.'},
+
+  {type:'verb', word:'anfangen', prep:'mit', case:'Dativ', group:'Beginn und Ende', meaning:'başlamak', example:'Wir fangen mit der Übung an.'},
+  {type:'noun', word:'der Anfang', prep:'mit', case:'Dativ', group:'Beginn und Ende', meaning:'başlangıç', example:'Der Anfang mit Deutsch war schwer.'},
+  {type:'verb', word:'aufhören', prep:'mit', case:'Dativ', group:'Beginn und Ende', meaning:'bırakmak / durmak', example:'Hör mit dem Rauchen auf.'},
+  {type:'verb', word:'sich beeilen', prep:'mit', case:'Dativ', group:'Beginn und Ende', meaning:'acele etmek', example:'Beeil dich mit den Hausaufgaben.'},
+  {type:'verb', word:'beginnen', prep:'mit', case:'Dativ', group:'Beginn und Ende', meaning:'başlamak', example:'Der Kurs beginnt mit einem Test.'},
+  {type:'noun', word:'der Beginn', prep:'mit', case:'Dativ', group:'Beginn und Ende', meaning:'başlangıç', example:'Der Beginn mit Theorie ist sinnvoll.'},
+  {type:'verb', word:'enden', prep:'mit', case:'Dativ', group:'Beginn und Ende', meaning:'ile bitmek', example:'Der Film endet mit einem Happy End.'},
+  {type:'adjective', word:'fertig', prep:'mit', case:'Dativ', group:'Beginn und Ende', meaning:'bitirmiş', example:'Ich bin mit der Arbeit fertig.'},
+  {type:'verb', word:'warten', prep:'mit', case:'Dativ', group:'Beginn und Ende', meaning:'bir şeyle beklemek / ertelemek', example:'Warte mit der Entscheidung noch.'},
+  {type:'verb', word:'zögern', prep:'mit', case:'Dativ', group:'Beginn und Ende', meaning:'bir şeyi geciktirmek', example:'Er zögert mit der Antwort.'},
+
+  {type:'verb', word:'sich erkundigen', prep:'nach', case:'Dativ', group:'Suche', meaning:'bir şey hakkında sormak', example:'Ich erkundige mich nach dem Termin.'},
+  {type:'noun', word:'die Erkundigung', prep:'nach', case:'Dativ', group:'Suche', meaning:'sorgulama', example:'Die Erkundigung nach dem Preis war nötig.'},
+  {type:'verb', word:'fragen', prep:'nach', case:'Dativ', group:'Suche', meaning:'sormak', example:'Ich frage nach dem Weg.'},
+  {type:'noun', word:'die Frage', prep:'nach', case:'Dativ', group:'Suche', meaning:'soru', example:'Die Frage nach dem Sinn ist alt.'},
+  {type:'verb', word:'rufen', prep:'nach', case:'Dativ', group:'Suche', meaning:'seslenmek / istemek', example:'Das Kind ruft nach seiner Mutter.'},
+  {type:'noun', word:'der Ruf', prep:'nach', case:'Dativ', group:'Suche', meaning:'çağrı', example:'Der Ruf nach Hilfe war laut.'},
+  {type:'verb', word:'sich sehnen', prep:'nach', case:'Dativ', group:'Suche', meaning:'özlem duymak', example:'Ich sehne mich nach Ruhe.'},
+  {type:'noun', word:'die Sehnsucht', prep:'nach', case:'Dativ', group:'Suche', meaning:'özlem', example:'Die Sehnsucht nach Heimat bleibt.'},
+  {type:'verb', word:'suchen', prep:'nach', case:'Dativ', group:'Suche', meaning:'aramak', example:'Wir suchen nach einer Lösung.'},
+  {type:'adjective', word:'süchtig', prep:'nach', case:'Dativ', group:'Suche', meaning:'bağımlı', example:'Er ist nach Erfolg süchtig.'},
+  {type:'adjective', word:'verrückt', prep:'nach', case:'Dativ', group:'Suche', meaning:'delice düşkün', example:'Sie ist verrückt nach Schokolade.'},
+
+  {type:'verb', word:'duften', prep:'nach', case:'Dativ', group:'Sinne', meaning:'güzel kokmak', example:'Es duftet nach Kaffee.'},
+  {type:'noun', word:'der Duft', prep:'nach', case:'Dativ', group:'Sinne', meaning:'güzel koku', example:'Der Duft nach Brot ist herrlich.'},
+  {type:'verb', word:'riechen', prep:'nach', case:'Dativ', group:'Sinne', meaning:'... gibi kokmak', example:'Es riecht nach Regen.'},
+  {type:'noun', word:'der Geruch', prep:'nach', case:'Dativ', group:'Sinne', meaning:'koku', example:'Der Geruch nach Rauch ist stark.'},
+  {type:'verb', word:'schmecken', prep:'nach', case:'Dativ', group:'Sinne', meaning:'... tadı vermek', example:'Die Suppe schmeckt nach Knoblauch.'},
+  {type:'noun', word:'der Geschmack', prep:'nach', case:'Dativ', group:'Sinne', meaning:'tat', example:'Der Geschmack nach Zitrone ist frisch.'},
+  {type:'verb', word:'stinken', prep:'nach', case:'Dativ', group:'Sinne', meaning:'kötü kokmak', example:'Es stinkt nach Gas.'},
+  {type:'noun', word:'der Gestank', prep:'nach', case:'Dativ', group:'Sinne', meaning:'pis koku', example:'Der Gestank nach Abfall ist schlimm.'},
+
+  {type:'adjective', word:'begeistert', prep:'von', case:'Dativ', group:'Thema', meaning:'çok etkilenmiş / hayran', example:'Ich bin von der Idee begeistert.'},
+  {type:'verb', word:'berichten', prep:'von', case:'Dativ', group:'Thema', meaning:'hakkında anlatmak', example:'Er berichtet von seiner Reise.'},
+  {type:'verb', word:'erzählen', prep:'von', case:'Dativ', group:'Thema', meaning:'anlatmak', example:'Sie erzählt von ihrer Kindheit.'},
+  {type:'adjective', word:'enttäuscht', prep:'von', case:'Dativ', group:'Thema', meaning:'hayal kırıklığına uğramış', example:'Wir sind von ihm enttäuscht.'},
+  {type:'verb', word:'halten', prep:'von', case:'Dativ', group:'Thema', meaning:'hakkında düşünmek', example:'Was hältst du von dem Plan?'},
+  {type:'verb', word:'handeln', prep:'von', case:'Dativ', group:'Thema', meaning:'içerik olarak ... ile ilgili olmak', example:'Der Film handelt von Krieg.'},
+  {type:'verb', word:'sprechen', prep:'von', case:'Dativ', group:'Thema', meaning:'...den söz etmek', example:'Alle sprechen von dir.'},
+  {type:'verb', word:'träumen', prep:'von', case:'Dativ', group:'Thema', meaning:'hayal etmek / rüya görmek', example:'Ich träume von einem Haus.'},
+  {type:'noun', word:'der Traum', prep:'von', case:'Dativ', group:'Thema', meaning:'hayal / rüya', example:'Der Traum von Freiheit lebt.'},
+  {type:'verb', word:'überzeugen', prep:'von', case:'Dativ', group:'Thema', meaning:'ikna etmek', example:'Er überzeugte mich von seiner Idee.'},
+  {type:'noun', word:'die Überzeugung', prep:'von', case:'Dativ', group:'Thema', meaning:'kanaat / ikna', example:'Die Überzeugung von der Wahrheit war stark.'},
+
+  {type:'verb', word:'abbringen', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'vazgeçirmek', example:'Niemand bringt mich von meinem Ziel ab.'},
+  {type:'verb', word:'abhängen', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'bağlı olmak', example:'Der Erfolg hängt von dir ab.'},
+  {type:'adjective', word:'abhängig', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'bağımlı / bağlı', example:'Er ist von Kaffee abhängig.'},
+  {type:'noun', word:'die Abhängigkeit', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'bağımlılık', example:'Die Abhängigkeit von Technik wächst.'},
+  {type:'verb', word:'ausgehen', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'-den yola çıkmak', example:'Wir gehen von diesem Punkt aus.'},
+  {type:'verb', word:'sich befreien', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'kurtulmak', example:'Sie befreit sich von alten Ängsten.'},
+  {type:'adjective', word:'frei', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'arınmış / bağımsız', example:'Das Land ist frei von Schnee.'},
+  {type:'noun', word:'die Befreiung', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'kurtuluş', example:'Die Befreiung von Stress dauert.'},
+  {type:'verb', word:'sich erholen', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'toparlanmak', example:'Ich erhole mich von der Operation.'},
+  {type:'noun', word:'die Erholung', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'iyileşme', example:'Die Erholung von der Krankheit braucht Zeit.'},
+  {type:'verb', word:'sich ernähren', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'... ile beslenmek', example:'Er ernährt sich von Gemüse.'},
+  {type:'verb', word:'erwarten', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'birinden beklemek', example:'Was erwartest du von mir?'},
+  {type:'noun', word:'die Erwartung', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'beklenti', example:'Die Erwartung von Perfektion ist gefährlich.'},
+  {type:'verb', word:'fordern', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'talep etmek', example:'Die Schule fordert viel von den Schülern.'},
+  {type:'verb', word:'leben', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'... ile geçinmek', example:'Er lebt von seiner Arbeit.'},
+  {type:'adjective', word:'müde', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'yorulmuş', example:'Ich bin von der Reise müde.'},
+  {type:'verb', word:'verlangen', prep:'von', case:'Dativ', group:'Herkunft / Ausgangspunkt', meaning:'istemek / talep etmek', example:'Er verlangt viel von seinen Mitarbeitern.'},
+
+  {type:'verb', word:'sich ängstigen', prep:'vor', case:'Dativ', group:'Gefahr', meaning:'bir şeyden korkmak', example:'Sie ängstigt sich vor Hunden.'},
+  {type:'noun', word:'die Angst', prep:'vor', case:'Dativ', group:'Gefahr', meaning:'...den korku', example:'Die Angst vor Prüfungen ist normal.'},
+  {type:'verb', word:'sich ekeln', prep:'vor', case:'Dativ', group:'Gefahr', meaning:'iğrenmek', example:'Er ekelt sich vor Spinnen.'},
+  {type:'noun', word:'der Ekel', prep:'vor', case:'Dativ', group:'Gefahr', meaning:'iğrenme', example:'Der Ekel vor Blut ist stark.'},
+  {type:'verb', word:'erschrecken', prep:'vor', case:'Dativ', group:'Gefahr', meaning:'korkup irkilmek', example:'Sie erschrak vor dem Hund.'},
+  {type:'verb', word:'flüchten', prep:'vor', case:'Dativ', group:'Gefahr', meaning:'kaçmak', example:'Die Menschen flüchten vor dem Krieg.'},
+  {type:'noun', word:'die Flucht', prep:'vor', case:'Dativ', group:'Gefahr', meaning:'kaçış', example:'Die Flucht vor Gewalt ist hart.'},
+  {type:'verb', word:'fliehen', prep:'vor', case:'Dativ', group:'Gefahr', meaning:'kaçmak', example:'Er floh vor der Polizei.'},
+  {type:'verb', word:'sich fürchten', prep:'vor', case:'Dativ', group:'Gefahr', meaning:'korkmak', example:'Ich fürchte mich vor der Dunkelheit.'},
+  {type:'noun', word:'die Furcht', prep:'vor', case:'Dativ', group:'Gefahr', meaning:'korku', example:'Die Furcht vor Fehlern blockiert viele.'},
+  {type:'verb', word:'sich schützen', prep:'vor', case:'Dativ', group:'Gefahr', meaning:'korunmak', example:'Schütze dich vor der Sonne.'},
+  {type:'noun', word:'der Schutz', prep:'vor', case:'Dativ', group:'Gefahr', meaning:'koruma', example:'Der Schutz vor Regen ist nötig.'},
+  {type:'verb', word:'verheimlichen', prep:'vor', case:'Dativ', group:'Gefahr', meaning:'saklamak', example:'Sie verheimlicht es vor ihren Eltern.'},
+  {type:'verb', word:'warnen', prep:'vor', case:'Dativ', group:'Gefahr', meaning:'uyarmak', example:'Der Arzt warnt vor Zucker.'},
+  {type:'noun', word:'die Warnung', prep:'vor', case:'Dativ', group:'Gefahr', meaning:'uyarı', example:'Die Warnung vor dem Sturm kam früh.'},
+
+  {type:'verb', word:'beglückwünschen', prep:'zu', case:'Dativ', group:'Anlass', meaning:'tebrik etmek', example:'Ich beglückwünsche dich zum Erfolg.'},
+  {type:'noun', word:'der Glückwunsch', prep:'zu', case:'Dativ', group:'Anlass', meaning:'kutlama', example:'Herzlichen Glückwunsch zum Geburtstag.'},
+  {type:'verb', word:'einladen', prep:'zu', case:'Dativ', group:'Anlass', meaning:'davet etmek', example:'Sie lädt uns zur Hochzeit ein.'},
+  {type:'noun', word:'die Einladung', prep:'zu', case:'Dativ', group:'Anlass', meaning:'davet', example:'Die Einladung zur Feier liegt da.'},
+  {type:'verb', word:'gratulieren', prep:'zu', case:'Dativ', group:'Anlass', meaning:'kutlamak', example:'Ich gratuliere dir zum Examen.'},
+  {type:'noun', word:'die Gratulation', prep:'zu', case:'Dativ', group:'Anlass', meaning:'kutlama', example:'Die Gratulation zum Sieg kam sofort.'},
+
+  {type:'adjective', word:'bereit', prep:'zu', case:'Dativ', group:'Kombination', meaning:'hazır', example:'Ich bin zur Abfahrt bereit.'},
+  {type:'noun', word:'die Bereitschaft', prep:'zu', case:'Dativ', group:'Kombination', meaning:'hazır olma / isteklilik', example:'Die Bereitschaft zur Hilfe ist wichtig.'},
+  {type:'verb', word:'sich eignen', prep:'zu', case:'Dativ', group:'Kombination', meaning:'bir amaca uygun olmak', example:'Das eignet sich gut zum Lernen.'},
+  {type:'noun', word:'die Eignung', prep:'zu', case:'Dativ', group:'Kombination', meaning:'uygunluk', example:'Die Eignung zum Beruf ist vorhanden.'},
+  {type:'adjective', word:'fähig', prep:'zu', case:'Dativ', group:'Kombination', meaning:'yapabilen', example:'Er ist zu großen Leistungen fähig.'},
+  {type:'noun', word:'die Fähigkeit', prep:'zu', case:'Dativ', group:'Kombination', meaning:'yetenek', example:'Die Fähigkeit zum Zuhören ist wichtig.'},
+  {type:'verb', word:'gehören', prep:'zu', case:'Dativ', group:'Kombination', meaning:'ait olmak', example:'Das gehört zu meinem Alltag.'},
+  {type:'noun', word:'die Zugehörigkeit', prep:'zu', case:'Dativ', group:'Kombination', meaning:'aidiyet', example:'Die Zugehörigkeit zur Gruppe gibt Halt.'},
+  {type:'verb', word:'neigen', prep:'zu', case:'Dativ', group:'Kombination', meaning:'eğilimli olmak', example:'Er neigt zu Übertreibungen.'},
+  {type:'noun', word:'die Neigung', prep:'zu', case:'Dativ', group:'Kombination', meaning:'eğilim', example:'Die Neigung zu Fehlern steigt bei Stress.'},
+  {type:'verb', word:'passen', prep:'zu', case:'Dativ', group:'Kombination', meaning:'uymak', example:'Das passt nicht zu dir.'},
+  {type:'verb', word:'zählen', prep:'zu', case:'Dativ', group:'Kombination', meaning:'-den sayılmak', example:'Er zählt zu den Besten.'},
+
+  {type:'verb', word:'anregen', prep:'zu', case:'Dativ', group:'Ziel', meaning:'teşvik etmek', example:'Das regt zum Nachdenken an.'},
+  {type:'noun', word:'die Anregung', prep:'zu', case:'Dativ', group:'Ziel', meaning:'teşvik', example:'Die Anregung zum Gespräch war gut.'},
+  {type:'verb', word:'auffordern', prep:'zu', case:'Dativ', group:'Ziel', meaning:'çağırmak / istemek', example:'Man fordert ihn zum Gehen auf.'},
+  {type:'noun', word:'die Aufforderung', prep:'zu', case:'Dativ', group:'Ziel', meaning:'çağrı', example:'Die Aufforderung zum Schweigen kam.'},
+  {type:'verb', word:'befördern', prep:'zu', case:'Dativ', group:'Ziel', meaning:'terfi ettirmek', example:'Sie wurde zur Leiterin befördert.'},
+  {type:'noun', word:'die Beförderung', prep:'zu', case:'Dativ', group:'Ziel', meaning:'terfi', example:'Die Beförderung zum Chef freut ihn.'},
+  {type:'verb', word:'beitragen', prep:'zu', case:'Dativ', group:'Ziel', meaning:'katkıda bulunmak', example:'Das trägt zum Erfolg bei.'},
+  {type:'noun', word:'der Beitrag', prep:'zu', case:'Dativ', group:'Ziel', meaning:'katkı', example:'Sein Beitrag zum Projekt war groß.'},
+  {type:'verb', word:'bringen', prep:'zu', case:'Dativ', group:'Ziel', meaning:'bir sonuca götürmek', example:'Was bringt dich zum Lachen?'},
+  {type:'verb', word:'dienen', prep:'zu', case:'Dativ', group:'Ziel', meaning:'hizmet etmek / amaca hizmet etmek', example:'Das dient zur Orientierung.'},
+  {type:'verb', word:'sich entschließen', prep:'zu', case:'Dativ', group:'Ziel', meaning:'karar vermek', example:'Ich entschließe mich zum Studium.'},
+  {type:'noun', word:'der Entschluss', prep:'zu', case:'Dativ', group:'Ziel', meaning:'karar', example:'Der Entschluss zum Umzug ist neu.'},
+  {type:'verb', word:'sich entwickeln', prep:'zu', case:'Dativ', group:'Ziel', meaning:'dönüşmek', example:'Er entwickelt sich zum Experten.'},
+  {type:'verb', word:'ernennen', prep:'zu', case:'Dativ', group:'Ziel', meaning:'atamak', example:'Man ernannte sie zur Direktorin.'},
+  {type:'noun', word:'die Ernennung', prep:'zu', case:'Dativ', group:'Ziel', meaning:'atanma', example:'Die Ernennung zum Minister war überraschend.'},
+  {type:'verb', word:'erziehen', prep:'zu', case:'Dativ', group:'Ziel', meaning:'yetiştirmek', example:'Die Eltern erziehen die Kinder zur Selbstständigkeit.'},
+  {type:'noun', word:'die Erziehung', prep:'zu', case:'Dativ', group:'Ziel', meaning:'eğitim / yetiştirme', example:'Die Erziehung zur Freiheit ist wichtig.'},
+  {type:'verb', word:'führen', prep:'zu', case:'Dativ', group:'Ziel', meaning:'sonuç vermek', example:'Das führt zu Problemen.'},
+  {type:'verb', word:'raten', prep:'zu', case:'Dativ', group:'Ziel', meaning:'önermek', example:'Der Arzt rät zu Ruhe.'},
+  {type:'noun', word:'der Rat', prep:'zu', case:'Dativ', group:'Ziel', meaning:'öneri', example:'Der Rat zur Vorsicht war gut.'},
+  {type:'verb', word:'überreden', prep:'zu', case:'Dativ', group:'Ziel', meaning:'ikna etmek', example:'Sie überredete ihn zum Bleiben.'},
+  {type:'noun', word:'die Überredung', prep:'zu', case:'Dativ', group:'Ziel', meaning:'ikna etme', example:'Die Überredung zum Kauf war geschickt.'},
+  {type:'verb', word:'verleiten', prep:'zu', case:'Dativ', group:'Ziel', meaning:'kışkırtmak / sürüklemek', example:'Der Erfolg verleitet zu Leichtsinn.'},
+  {type:'verb', word:'wählen', prep:'zu', case:'Dativ', group:'Ziel', meaning:'bir göreve seçmek', example:'Man wählte ihn zum Sprecher.'},
+  {type:'noun', word:'die Wahl', prep:'zu', case:'Dativ', group:'Ziel', meaning:'seçilme', example:'Die Wahl zum Vorsitzenden war knapp.'},
+  {type:'verb', word:'werden', prep:'zu', case:'Dativ', group:'Ziel', meaning:'olmak / dönüşmek', example:'Er wird zum Vorbild.'},
+  {type:'verb', word:'zwingen', prep:'zu', case:'Dativ', group:'Ziel', meaning:'zorlamak', example:'Die Lage zwingt uns zum Handeln.'},
+  {type:'noun', word:'der Zwang', prep:'zu', case:'Dativ', group:'Ziel', meaning:'zorunluluk', example:'Der Zwang zum Sparen bleibt.'},
+
+  // different preps / specials
+  {type:'special', word:'arbeiten', prep:'als', case:'Nominativ', group:'Identität', meaning:'olarak çalışmak', example:'Sie arbeitet als Lehrerin.'},
+  {type:'special', word:'dienen', prep:'als', case:'Nominativ', group:'Identität', meaning:'olarak hizmet etmek', example:'Das dient als Beispiel.'},
+  {type:'special', word:'gelten', prep:'als', case:'Nominativ', group:'Identität', meaning:'olarak kabul edilmek', example:'Er gilt als Experte.'},
+  {type:'special', word:'ansehen', prep:'als', case:'Akkusativ', group:'Identität', meaning:'olarak görmek', example:'Ich sehe ihn als Freund an.'},
+  {type:'special', word:'bezeichnen', prep:'als', case:'Akkusativ', group:'Identität', meaning:'olarak tanımlamak', example:'Man bezeichnet das als Erfolg.'},
+  {type:'special', word:'beschreiben', prep:'als', case:'Akkusativ', group:'Identität', meaning:'olarak tasvir etmek', example:'Sie beschreibt ihn als ruhig.'},
+
+  {type:'verb', word:'adressieren', prep:'an', case:'Akkusativ', group:'Kontakt', meaning:'adreslemek', example:'Der Brief ist an dich adressiert.'},
+  {type:'verb', word:'sich anpassen', prep:'an', case:'Akkusativ', group:'Kontakt', meaning:'uyum sağlamak', example:'Ich passe mich an die Situation an.'},
+  {type:'noun', word:'die Anpassung', prep:'an', case:'Akkusativ', group:'Kontakt', meaning:'uyum', example:'Die Anpassung an das Klima dauert.'},
+  {type:'verb', word:'denken', prep:'an', case:'Akkusativ', group:'Kontakt', meaning:'düşünmek', example:'Ich denke an dich.'},
+  {type:'noun', word:'der Gedanke', prep:'an', case:'Akkusativ', group:'Kontakt', meaning:'düşünce', example:'Der Gedanke an Urlaub macht mich froh.'},
+  {type:'verb', word:'sich erinnern', prep:'an', case:'Akkusativ', group:'Kontakt', meaning:'hatırlamak', example:'Ich erinnere mich an meine Kindheit.'},
+  {type:'noun', word:'die Erinnerung', prep:'an', case:'Akkusativ', group:'Kontakt', meaning:'anı / hatıra', example:'Die Erinnerung an ihn bleibt.'},
+  {type:'verb', word:'sich gewöhnen', prep:'an', case:'Akkusativ', group:'Kontakt', meaning:'alışmak', example:'Ich gewöhne mich an den Lärm.'},
+  {type:'adjective', word:'gewöhnt', prep:'an', case:'Akkusativ', group:'Kontakt', meaning:'alışmış', example:'Er ist an Kälte gewöhnt.'},
+  {type:'verb', word:'glauben', prep:'an', case:'Akkusativ', group:'Kontakt', meaning:'inanmak', example:'Ich glaube an dich.'},
+  {type:'noun', word:'der Glaube', prep:'an', case:'Akkusativ', group:'Kontakt', meaning:'inanç', example:'Der Glaube an Erfolg ist wichtig.'},
+  {type:'verb', word:'sich richten', prep:'an', case:'Akkusativ', group:'Kontakt', meaning:'yönelmek', example:'Die Kritik richtet sich an die Leitung.'},
+  {type:'verb', word:'schicken', prep:'an', case:'Akkusativ', group:'Kontakt', meaning:'göndermek', example:'Ich schicke die Mail an dich.'},
+  {type:'verb', word:'schreiben', prep:'an', case:'Akkusativ', group:'Kontakt', meaning:'yazmak', example:'Er schreibt an seine Freundin.'},
+  {type:'verb', word:'senden', prep:'an', case:'Akkusativ', group:'Kontakt', meaning:'göndermek', example:'Wir senden das Paket an die Firma.'},
+
+  {type:'verb', word:'ändern', prep:'an', case:'Dativ', group:'Kontakt', meaning:'bir şeyde değişiklik yapmak', example:'Wir ändern etwas an dem Plan.'},
+  {type:'noun', word:'die Änderung', prep:'an', case:'Dativ', group:'Kontakt', meaning:'değişiklik', example:'Die Änderung an der Datei ist klein.'},
+  {type:'verb', word:'erkranken', prep:'an', case:'Dativ', group:'Kontakt', meaning:'hastalanmak', example:'Er erkrankte an Grippe.'},
+  {type:'adjective', word:'erkrankt', prep:'an', case:'Dativ', group:'Kontakt', meaning:'hasta', example:'Sie ist an Krebs erkrankt.'},
+  {type:'noun', word:'die Erkrankung', prep:'an', case:'Dativ', group:'Kontakt', meaning:'hastalık', example:'Die Erkrankung an Malaria ist gefährlich.'},
+  {type:'verb', word:'leiden', prep:'an', case:'Dativ', group:'Kontakt', meaning:'acı çekmek / muzdarip olmak', example:'Er leidet an Migräne.'},
+  {type:'noun', word:'das Leiden', prep:'an', case:'Dativ', group:'Kontakt', meaning:'acı çekme', example:'Das Leiden an der Krankheit war lang.'},
+  {type:'verb', word:'liegen', prep:'an', case:'Dativ', group:'Kontakt', meaning:'sebebi ... olmak', example:'Das liegt am Wetter.'},
+  {type:'verb', word:'sich orientieren', prep:'an', case:'Dativ', group:'Kontakt', meaning:'kendini göre ayarlamak', example:'Ich orientiere mich an deinem Vorschlag.'},
+  {type:'noun', word:'die Orientierung', prep:'an', case:'Dativ', group:'Kontakt', meaning:'yönelme / rehber alma', example:'Die Orientierung an Vorbildern ist normal.'},
+  {type:'verb', word:'sich rächen', prep:'an', case:'Dativ', group:'Kontakt', meaning:'birinden intikam almak', example:'Er rächte sich an seinem Feind.'},
+  {type:'noun', word:'die Rache', prep:'an', case:'Dativ', group:'Kontakt', meaning:'birinden alınan intikam', example:'Die Rache am Rivalen misslang.'},
+  {type:'adjective', word:'schuldig', prep:'an', case:'Dativ', group:'Kontakt', meaning:'...da suçlu', example:'Er ist an dem Unfall schuld.'},
+  {type:'noun', word:'die Schuld', prep:'an', case:'Dativ', group:'Kontakt', meaning:'suç / kusur', example:'Die Schuld am Problem liegt nicht bei mir.'},
+  {type:'verb', word:'sterben', prep:'an', case:'Dativ', group:'Kontakt', meaning:'nedeniyle ölmek', example:'Viele starben an der Krankheit.'},
+  {type:'verb', word:'teilnehmen', prep:'an', case:'Dativ', group:'Kontakt', meaning:'katılmak', example:'Ich nehme an dem Kurs teil.'},
+  {type:'noun', word:'die Teilnahme', prep:'an', case:'Dativ', group:'Kontakt', meaning:'katılım', example:'Die Teilnahme am Wettbewerb ist kostenlos.'},
+  {type:'verb', word:'zweifeln', prep:'an', case:'Dativ/Genitiv', group:'Kontakt', meaning:'şüphe etmek', example:'Ich zweifle an seinem Plan.'},
+  {type:'noun', word:'der Zweifel', prep:'an', case:'Dativ/Genitiv', group:'Kontakt', meaning:'şüphe', example:'Der Zweifel an der Theorie wächst.'},
+
+  {type:'verb', word:'basieren', prep:'auf', case:'Dativ', group:'Basis', meaning:'temele dayanmak', example:'Die Theorie basiert auf Daten.'},
+  {type:'verb', word:'beharren', prep:'auf', case:'Dativ', group:'Basis', meaning:'ısrar etmek', example:'Er beharrt auf seinem Recht.'},
+  {type:'verb', word:'bestehen', prep:'auf', case:'Dativ', group:'Basis', meaning:'ısrar etmek', example:'Sie besteht auf Ordnung.'},
+  {type:'verb', word:'fußen', prep:'auf', case:'Dativ', group:'Basis', meaning:'dayanmak', example:'Das Konzept fußt auf Erfahrung.'},
+  {type:'verb', word:'sich verlassen', prep:'auf', case:'Akkusativ', group:'Basis', meaning:'güvenmek', example:'Ich verlasse mich auf dich.'},
+  {type:'verb', word:'vertrauen', prep:'auf', case:'Akkusativ', group:'Basis', meaning:'güvenmek', example:'Manchmal vertraue ich auf mein Gefühl.'},
+  {type:'noun', word:'das Vertrauen', prep:'auf', case:'Akkusativ', group:'Basis', meaning:'güven', example:'Das Vertrauen auf Hilfe ist groß.'},
+
+  {type:'verb', word:'bestehen', prep:'in', case:'Dativ', group:'Zustand', meaning:'...den ibaret olmak', example:'Seine Aufgabe besteht in Beratung.'},
+  {type:'verb', word:'sich irren', prep:'in', case:'Dativ', group:'Zustand', meaning:'yanılmak', example:'Du irrst dich in ihm.'},
+  {type:'noun', word:'der Irrtum', prep:'in', case:'Dativ', group:'Zustand', meaning:'yanılgı', example:'Der Irrtum in dieser Sache ist typisch.'},
+  {type:'verb', word:'sich täuschen', prep:'in', case:'Dativ', group:'Zustand', meaning:'yanılmak', example:'Ich täusche mich in dir.'},
+  {type:'noun', word:'die Täuschung', prep:'in', case:'Dativ', group:'Zustand', meaning:'yanılma', example:'Die Täuschung in der Einschätzung war teuer.'},
+  {type:'verb', word:'sich unterscheiden', prep:'in', case:'Dativ', group:'Zustand', meaning:'... açısından farklı olmak', example:'Die Gruppen unterscheiden sich in der Größe.'},
+  {type:'noun', word:'die Unterscheidung', prep:'in', case:'Dativ', group:'Zustand', meaning:'ayırt etme', example:'Die Unterscheidung in Kategorien ist sinnvoll.'},
+
+  {type:'verb', word:'geraten', prep:'in', case:'Akkusativ', group:'Transformation', meaning:'bir duruma düşmek', example:'Er gerät in Panik.'},
+  {type:'verb', word:'gliedern', prep:'in', case:'Akkusativ', group:'Transformation', meaning:'ayırmak', example:'Man gliedert den Text in Kapitel.'},
+  {type:'noun', word:'die Gliederung', prep:'in', case:'Akkusativ', group:'Transformation', meaning:'bölümleme', example:'Die Gliederung in drei Teile ist klar.'},
+  {type:'verb', word:'übersetzen', prep:'in', case:'Akkusativ', group:'Transformation', meaning:'bir dile çevirmek', example:'Er übersetzt den Text ins Deutsche.'},
+  {type:'noun', word:'die Übersetzung', prep:'in', case:'Akkusativ', group:'Transformation', meaning:'hedef dile çeviri', example:'Die Übersetzung ins Türkische ist fertig.'},
+  {type:'verb', word:'sich verlieben', prep:'in', case:'Akkusativ', group:'Transformation', meaning:'aşık olmak', example:'Sie verliebt sich in ihn.'},
+  {type:'verb', word:'sich versetzen', prep:'in', case:'Akkusativ', group:'Transformation', meaning:'kendini yerine koymak', example:'Versetz dich in meine Lage.'},
+  {type:'verb', word:'sich verwandeln', prep:'in', case:'Akkusativ', group:'Transformation', meaning:'dönüşmek', example:'Die Raupe verwandelt sich in einen Schmetterling.'},
+  {type:'noun', word:'die Verwandlung', prep:'in', case:'Akkusativ', group:'Transformation', meaning:'dönüşüm', example:'Die Verwandlung in Eis erfolgte schnell.'},
+
+  // dative-only verbs page 10-11
+  {type:'special', word:'abraten', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'vazgeçirmeyi önermek', example:'Man hat ihm davon abgeraten.'},
+  {type:'special', word:'absagen', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'iptal etmek / birine iptal söylemek', example:'Ich muss dir den Termin absagen.'},
+  {type:'special', word:'ähneln', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'benzemek', example:'Sie ähnelt ihrem Vater.'},
+  {type:'special', word:'ausweichen', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'kaçınmak / yol vermek', example:'Der Pkw wich dem Lkw aus.'},
+  {type:'special', word:'begegnen', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'karşılaşmak', example:'Er begegnete mir auf der Straße.'},
+  {type:'special', word:'beitreten', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'katılmak', example:'Er trat dem Verein bei.'},
+  {type:'special', word:'danken', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'teşekkür etmek', example:'Ich danke Ihnen.'},
+  {type:'special', word:'drohen', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'tehdit etmek', example:'Uns droht Gefahr.'},
+  {type:'special', word:'einfallen', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'aklına gelmek', example:'Mir ist eine Idee eingefallen.'},
+  {type:'special', word:'fehlen', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'eksik olmak', example:'Du fehlst mir.'},
+  {type:'special', word:'folgen', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'takip etmek', example:'Bitte folgen Sie den Anweisungen.'},
+  {type:'special', word:'gefallen', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'hoş gelmek', example:'Die Krawatte gefällt mir.'},
+  {type:'special', word:'gelingen', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'başarmak', example:'Die Präsentation ist ihm gelungen.'},
+  {type:'special', word:'genügen', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'yetmek', example:'Das genügt mir nicht.'},
+  {type:'special', word:'glauben', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'inanmak', example:'Mein Freund glaubt mir nicht.'},
+  {type:'special', word:'gratulieren', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'kutlamak', example:'Alle gratulierten ihm.'},
+  {type:'special', word:'helfen', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'yardım etmek', example:'Kannst du mir helfen?'},
+  {type:'special', word:'passen', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'uymak', example:'Die Hose passt mir nicht.'},
+  {type:'special', word:'passieren', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'birinin başına gelmek', example:'Mir ist etwas passiert.'},
+  {type:'special', word:'raten', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'öğüt vermek', example:'Ich rate dir zur Ruhe.'},
+  {type:'special', word:'schaden', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'zarar vermek', example:'Rauchen schadet der Gesundheit.'},
+  {type:'special', word:'schmecken', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'tadı hoş gelmek', example:'Wie schmeckt dir die Suppe?'},
+  {type:'special', word:'vertrauen', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'güvenmek', example:'Ich vertraue dir.'},
+  {type:'special', word:'verzeihen', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'affetmek', example:'Kannst du mir verzeihen?'},
+  {type:'special', word:'wehtun', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'acı vermek', example:'Mir tut der Kopf weh.'},
+  {type:'special', word:'widersprechen', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'itiraz etmek', example:'Ich möchte Ihnen nicht widersprechen.'},
+  {type:'special', word:'zuhören', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'dinlemek', example:'Die Kinder hören der Lehrerin zu.'},
+  {type:'special', word:'zustimmen', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'onaylamak / katılmak', example:'Ich stimme dir zu.'},
+  {type:'special', word:'sich zuwenden', prep:'', case:'Dativ', group:'Verben mit Dativ', meaning:'yönelmek', example:'Sie wendet sich ihrem Nachbarn zu.'},
+
+  {type:'adjective', word:'ähnlich', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'benzer', example:'Sie ist ihrem Vater ähnlich.'},
+  {type:'adjective', word:'bewusst', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'farkında', example:'Ich bin mir der Gefahr bewusst.'},
+  {type:'adjective', word:'dankbar', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'minnettar', example:'Ich bin meinen Eltern dankbar.'},
+  {type:'adjective', word:'fremd', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'yabancı', example:'Die Stadt ist mir fremd.'},
+  {type:'adjective', word:'gefährlich', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'tehlikeli', example:'Er kann mir gefährlich werden.'},
+  {type:'adjective', word:'klar', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'açık', example:'Das war ihm nicht klar.'},
+  {type:'adjective', word:'lästig', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'rahatsız edici', example:'Die Hausarbeit ist mir lästig.'},
+  {type:'adjective', word:'möglich', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'mümkün', example:'Ist es Ihnen möglich zu kommen?'},
+  {type:'adjective', word:'neu', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'yeni', example:'Das ist mir neu.'},
+  {type:'adjective', word:'nützlich', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'yararlı', example:'Das war ihm nützlich.'},
+  {type:'adjective', word:'peinlich', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'utandırıcı', example:'Das ist mir peinlich.'},
+  {type:'adjective', word:'schlecht', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'kötü hissettiren', example:'Auf dem Schiff wird ihm schlecht.'},
+  {type:'adjective', word:'sympathisch', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'sempatik', example:'Der Kollege ist mir sympathisch.'},
+  {type:'adjective', word:'treu', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'sadık', example:'Sie blieb ihm treu.'},
+  {type:'adjective', word:'überlegen', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'üstün', example:'Im Tennis ist er mir überlegen.'},
+  {type:'adjective', word:'unterlegen', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'zayıf / alt', example:'Heute bin ich dir unterlegen.'},
+  {type:'adjective', word:'verbunden', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'bağlı', example:'Ich fühle mich dir verbunden.'},
+  {type:'adjective', word:'wichtig', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'önemli', example:'Ein gutes Klima ist mir wichtig.'},
+  {type:'adjective', word:'willkommen', prep:'', case:'Dativ', group:'Adjektive mit Dativ', meaning:'hoş gelmiş', example:'Sie sind uns herzlich willkommen.'},
+
+  {type:'special', word:'abfragen', prep:'', case:'Akkusativ', group:'Verben mit zwei Akkusativen', meaning:'birine bir şeyi sormak (iki Akk.)', example:'Sie fragt ihn die Wörter ab.'},
+  {type:'special', word:'kosten', prep:'', case:'Akkusativ', group:'Verben mit zwei Akkusativen', meaning:'birine bir şeye mal olmak', example:'Das kostet dich einen Euro.'},
+  {type:'special', word:'lehren', prep:'', case:'Akkusativ', group:'Verben mit zwei Akkusativen', meaning:'öğretmek', example:'Sie lehrt mich die Regeln.'},
+  {type:'special', word:'nennen', prep:'', case:'Akkusativ', group:'Verben mit zwei Akkusativen', meaning:'adlandırmak', example:'Sie nannten ihn einen Feigling.'},
+  {type:'special', word:'schimpfen', prep:'', case:'Akkusativ', group:'Verben mit zwei Akkusativen', meaning:'birine bir şey demek', example:'Sie schimpfte ihn einen Idioten.'},
+  {type:'special', word:'taufen', prep:'', case:'Akkusativ', group:'Verben mit zwei Akkusativen', meaning:'isim vermek', example:'Sie tauften ihren Sohn Benjamin.'},
+
+  {type:'special', word:'sich annehmen', prep:'Genitiv', case:'Genitiv', group:'Verben mit Genitiv', meaning:'üstlenmek / ilgilenmek', example:'Bitte nehmen Sie sich dieser Sache an.'},
+  {type:'special', word:'bedürfen', prep:'Genitiv', case:'Genitiv', group:'Verben mit Genitiv', meaning:'ihtiyaç duymak', example:'Die Nachbarin bedarf der Unterstützung.'},
+  {type:'special', word:'sich erfreuen', prep:'Genitiv', case:'Genitiv', group:'Verben mit Genitiv', meaning:'yararlanmak / sahip olmak', example:'Er erfreut sich bester Gesundheit.'},
+  {type:'special', word:'gedenken', prep:'Genitiv', case:'Genitiv', group:'Verben mit Genitiv', meaning:'anmak', example:'Man gedachte der Opfer.'},
+  {type:'special', word:'sich schämen', prep:'Genitiv', case:'Genitiv', group:'Verben mit Genitiv', meaning:'utanmak', example:'Er schämt sich seiner alten Hose.'},
+  {type:'special', word:'anklagen', prep:'Genitiv', case:'Genitiv', group:'Akk + Genitiv', meaning:'ile suçlamak', example:'Man klagte ihn des Mordes an.'},
+  {type:'special', word:'beschuldigen', prep:'Genitiv', case:'Genitiv', group:'Akk + Genitiv', meaning:'suçlamak', example:'Sie beschuldigte ihn des Betrugs.'},
+  {type:'special', word:'bezichtigen', prep:'Genitiv', case:'Genitiv', group:'Akk + Genitiv', meaning:'itham etmek', example:'Er bezichtigte sie des Diebstahls.'},
+  {type:'special', word:'entheben', prep:'Genitiv', case:'Genitiv', group:'Akk + Genitiv', meaning:'görevden almak', example:'Er wurde aller Ämter enthoben.'},
+  {type:'special', word:'überführen', prep:'Genitiv', case:'Genitiv', group:'Akk + Genitiv', meaning:'suçu kanıtlamak', example:'Man überführte ihn des Dopings.'},
+  {type:'special', word:'verdächtigen', prep:'Genitiv', case:'Genitiv', group:'Akk + Genitiv', meaning:'şüphelenmek', example:'Man verdächtigte sie des Mordes.'},
+  {type:'special', word:'berauben', prep:'Genitiv', case:'Genitiv', group:'Akk + Genitiv', meaning:'mahrum bırakmak', example:'Sie berauben Menschen ihrer Lebensgrundlage.'},
+];
+
+const irregularVerbs = [
+  ['bergen','birgt','barg','hat geborgen'],
+  ['brechen','bricht','brach','hat/ist gebrochen'],
+  ['empfehlen','empfiehlt','empfahl','hat empfohlen'],
+  ['erschrecken','erschreckt','erschrak / erschreckte','ist erschrocken / hat erschreckt'],
+  ['gelten','gilt','galt','hat gegolten'],
+  ['helfen','hilft','half','hat geholfen'],
+  ['nehmen','nimmt','nahm','hat genommen'],
+  ['sprechen','spricht','sprach','hat gesprochen'],
+  ['stehlen','stiehlt','stahl','hat gestohlen'],
+  ['sterben','stirbt','starb','ist gestorben'],
+  ['treffen','trifft','traf','hat getroffen'],
+  ['werfen','wirft','warf','hat geworfen'],
+  ['binden','bindet','band','hat gebunden'],
+  ['finden','findet','fand','hat gefunden'],
+  ['gelingen','gelingt','gelang','ist gelungen'],
+  ['singen','singt','sang','hat gesungen'],
+  ['sinken','sinkt','sank','ist gesunken'],
+  ['springen','springt','sprang','ist/hat gesprungen'],
+  ['trinken','trinkt','trank','hat getrunken'],
+  ['zwingen','zwingt','zwang','hat gezwungen'],
+  ['bieten','bietet','bot','hat geboten'],
+  ['fliegen','fliegt','flog','ist geflogen'],
+  ['fliehen','flieht','floh','ist geflohen'],
+  ['fließen','fließt','floss','ist geflossen'],
+  ['frieren','friert','fror','hat/ist gefroren'],
+  ['genießen','genießt','genoss','hat genossen'],
+  ['riechen','riecht','roch','hat gerochen'],
+  ['schieben','schiebt','schob','hat geschoben'],
+  ['schließen','schließt','schloss','hat geschlossen'],
+  ['verlieren','verliert','verlor','hat verloren'],
+  ['ziehen','zieht','zog','hat/ist gezogen'],
+  ['bleiben','bleibt','blieb','ist geblieben'],
+  ['entscheiden','entscheidet','entschied','hat entschieden'],
+  ['leihen','leiht','lieh','hat geliehen'],
+  ['schreiben','schreibt','schrieb','hat geschrieben'],
+  ['schreien','schreit','schrie','hat geschrien'],
+  ['steigen','steigt','stieg','ist gestiegen'],
+  ['treiben','treibt','trieb','hat getrieben'],
+  ['verzeihen','verzeiht','verzieh','hat verziehen'],
+  ['beißen','beißt','biss','hat gebissen'],
+  ['greifen','greift','griff','hat gegriffen'],
+  ['leiden','leidet','litt','hat gelitten'],
+  ['reißen','reißt','riss','hat/ist gerissen'],
+  ['reiten','reitet','ritt','ist geritten'],
+  ['schneiden','schneidet','schnitt','hat geschnitten'],
+  ['streiten','streitet','stritt','hat gestritten'],
+  ['essen','isst','aß','hat gegessen'],
+  ['geben','gibt','gab','hat gegeben'],
+  ['lesen','liest','las','hat gelesen'],
+  ['sehen','sieht','sah','hat gesehen'],
+  ['treten','tritt','trat','hat getreten'],
+  ['vergessen','vergisst','vergaß','hat vergessen'],
+  ['brennen','brennt','brannte','hat gebrannt'],
+  ['denken','denkt','dachte','hat gedacht'],
+  ['kennen','kennt','kannte','hat gekannt'],
+  ['nennen','nennt','nannte','hat genannt'],
+  ['rennen','rennt','rannte','ist gerannt'],
+  ['stehen','steht','stand','hat gestanden'],
+  ['fallen','fällt','fiel','ist gefallen'],
+  ['fangen','fängt','fing','hat gefangen'],
+  ['halten','hält','hielt','hat gehalten'],
+  ['lassen','lässt','ließ','hat gelassen'],
+  ['schlafen','schläft','schlief','hat geschlafen'],
+  ['fahren','fährt','fuhr','hat/ist gefahren'],
+  ['laden','lädt','lud','hat geladen'],
+  ['schlagen','schlägt','schlug','hat geschlagen'],
+  ['tragen','trägt','trug','hat getragen'],
+  ['wachsen','wächst','wuchs','ist gewachsen'],
+  ['waschen','wäscht','wusch','hat gewaschen'],
+  ['beginnen','beginnt','begann','hat begonnen'],
+  ['gewinnen','gewinnt','gewann','hat gewonnen'],
+  ['schwimmen','schwimmt','schwamm','hat/ist geschwommen'],
+  ['liegen','liegt','lag','hat gelegen'],
+  ['sitzen','sitzt','saß','hat gesessen'],
+  ['backen','bäckt/backt','backte/buk','hat gebacken'],
+  ['bringen','bringt','brachte','hat gebracht'],
+  ['gehen','geht','ging','ist gegangen'],
+  ['kommen','kommt','kam','ist gekommen'],
+  ['laufen','läuft','lief','ist gelaufen'],
+  ['lügen','lügt','log','hat gelogen'],
+  ['rufen','ruft','rief','hat gerufen'],
+  ['schmelzen','schmilzt','schmolz','hat/ist geschmolzen'],
+  ['schwören','schwört','schwor','hat geschworen'],
+  ['stoßen','stößt','stieß','hat/ist gestoßen'],
+  ['tun','tut','tat','hat getan'],
+  ['wissen','weiß','wusste','hat gewusst'],
+  ['werden','wird','wurde','ist geworden'],
+  ['sein','ist','war','ist gewesen'],
+  ['haben','hat','hatte','hat gehabt'],
+  ['dürfen','darf','durfte','hat gedurft / hat ... dürfen'],
+  ['können','kann','konnte','hat gekonnt / hat ... können'],
+  ['müssen','muss','musste','hat gemusst / hat ... müssen'],
+  ['sollen','soll','sollte','hat gesollt / hat ... sollen'],
+  ['wollen','will','wollte','hat gewollt / hat ... wollen']
+].map(v => ({
+  type:'irregular',
+  word:v[0],
+  present:v[1],
+  praeteritum:v[2],
+  perfekt:v[3],
+  case:'—',
+  group:'Unregelmäßige Verben',
+  meaning:'3. tekil kişi formları',
+  example:`${v[0]} – ${v[1]} – ${v[2]} – ${v[3]}`
+}));
+
+let allEntries = [...prepositionGroups, ...lexicalData, ...irregularVerbs];
+let filtered = [...allEntries];
+let currentTab = 'explorer';
+let flashIndex = 0;
+let flashBack = false;
+let quizScore = 0;
+let quizAsked = 0;
+let currentQuiz = null;
+
+const el = sel => document.querySelector(sel);
+const els = sel => [...document.querySelectorAll(sel)];
+
+function statify(){
+  el('#statEntries').textContent = allEntries.length;
+  el('#statIrregular').textContent = irregularVerbs.length;
+  el('#statPrep').textContent = lexicalData.filter(x => x.prep).length;
+}
+statify();
+
+function renderPrepMap(){
+  const box = el('#prepMap');
+  box.innerHTML = '';
+  prepositionGroups.forEach(g=>{
+    const div = document.createElement('div');
+    div.className='item';
+    div.innerHTML = `
+      <div class="bigword" style="font-size:22px">${g.title}</div>
+      <div class="chips">${g.entries.map(x=>`<span class="chip ${g.case==='Dativ'?'pink':g.case==='Akkusativ'?'blue':g.case==='Genitiv'?'yellow':'green'}">${x}</span>`).join('')}</div>
+      <div class="example">${g.note || ''}</div>
+    `;
+    box.appendChild(div);
+  });
+}
+renderPrepMap();
+
+function applyFilters(){
+  const q = el('#searchInput').value.trim().toLowerCase();
+  const type = el('#typeFilter').value;
+  const kase = el('#caseFilter').value;
+  filtered = allEntries.filter(item=>{
+    const hay = JSON.stringify(item).toLowerCase();
+    const okQ = !q || hay.includes(q);
+    const okT = type==='all' || item.type===type;
+    const okC = kase==='all' || (item.case||'').includes(kase);
+    return okQ && okT && okC;
+  });
+  renderList();
+  renderFlash();
+}
+function cardHTML(item){
+  if(item.type==='preposition'){
+    return `
+      <div class="item">
+        <div class="bigword">${item.title}</div>
+        <div class="chips">
+          <span class="chip yellow">Kasus: ${item.case}</span>
+          <span class="chip gray">Tür: Präposition</span>
+        </div>
+        <div class="chips">${item.entries.map(e=>`<span class="chip ${item.case==='Dativ'?'pink':item.case==='Akkusativ'?'blue':item.case==='Genitiv'?'yellow':'green'}">${e}</span>`).join('')}</div>
+        <div class="example">${item.note || ''}</div>
+      </div>
+    `;
+  }
+  if(item.type==='irregular'){
+    return `
+      <div class="item">
+        <div class="bigword">${item.word}</div>
+        <div class="chips">
+          <span class="chip gray">unregelmäßiges Verb</span>
+        </div>
+        <div class="example">
+          <b>Präsens:</b> ${item.present}<br>
+          <b>Präteritum:</b> ${item.praeteritum}<br>
+          <b>Perfekt:</b> ${item.perfekt}
+        </div>
+      </div>
+    `;
+  }
+  return `
+    <div class="item">
+      <div class="bigword">${item.word}${item.prep ? ' <span class="muted" style="font-size:22px">+ '+item.prep+'</span>' : ''}</div>
+      <div class="chips">
+        <span class="chip ${item.type==='verb'?'blue':item.type==='adjective'?'pink':item.type==='noun'?'green':'yellow'}">${item.type}</span>
+        <span class="chip gray">${item.group || 'genel'}</span>
+        <span class="chip yellow">${item.case || '—'}</span>
+      </div>
+      <div class="example">
+        <b>Anlam:</b> ${item.meaning || '—'}<br>
+        <b>Örnek:</b> ${item.example || '—'}
+      </div>
+    </div>
+  `;
+}
+function renderList(){
+  const list = el('#list');
+  list.innerHTML = filtered.map(cardHTML).join('');
+  el('#visibleCount').textContent = filtered.length;
+}
+renderList();
+
+function switchTab(tab){
+  currentTab = tab;
+  els('.tab').forEach(t=>t.classList.toggle('active', t.dataset.tab===tab));
+  el('#explorerView').classList.toggle('hidden', tab!=='explorer');
+  el('#flashcardsView').classList.toggle('hidden', tab!=='flashcards');
+  el('#quizView').classList.toggle('hidden', tab!=='quiz');
+  el('#builderView').classList.toggle('hidden', tab!=='builder');
+}
+els('.tab').forEach(t=> t.addEventListener('click', ()=> switchTab(t.dataset.tab)));
+
+el('#modeFilter').addEventListener('change', e=> switchTab(e.target.value));
+el('#searchInput').addEventListener('input', applyFilters);
+el('#typeFilter').addEventListener('change', applyFilters);
+el('#caseFilter').addEventListener('change', applyFilters);
+el('#shuffleBtn').addEventListener('click', ()=>{
+  filtered = filtered.sort(()=>Math.random()-0.5);
+  renderList();
+  flashIndex = 0;
+  renderFlash();
+  generateQuiz();
+});
+
+function getFlashPool(){
+  return filtered.filter(x=>x.type!=='preposition');
+}
+function renderFlash(){
+  const pool = getFlashPool();
+  if(!pool.length){
+    el('#flashTitle').textContent = 'Kayıt bulunamadı';
+    el('#flashFrontText').textContent = 'Arama veya filtreyi değiştir.';
+    el('#flashMeta').innerHTML = '';
+    return;
+  }
+  if(flashIndex>=pool.length) flashIndex=0;
+  const item = pool[flashIndex];
+  el('#flashLabel').textContent = item.type === 'irregular' ? 'Unregelmäßiges Verb' : `${item.type} • ${item.group || ''}`;
+  el('#flashTitle').textContent = item.word + (item.prep ? ' + ' + item.prep : '');
+  if(!flashBack){
+    el('#flashFrontText').innerHTML = item.type==='irregular'
+      ? 'Arka yüzde Präsens, Präteritum ve Perfekt formları var.'
+      : `Bu yapı ne demek? Hangi kasusla geliyor? Örnek cümleyi hatırlıyor musun?`;
+  } else {
+    el('#flashFrontText').innerHTML = item.type==='irregular'
+      ? `<b>Präsens:</b> ${item.present}<br><b>Präteritum:</b> ${item.praeteritum}<br><b>Perfekt:</b> ${item.perfekt}`
+      : `<b>Anlam:</b> ${item.meaning || '—'}<br><b>Kasus:</b> ${item.case || '—'}<br><b>Örnek:</b> ${item.example || '—'}`;
+  }
+  el('#flashMeta').innerHTML = `
+    <div class="item">
+      <div class="chips">
+        <span class="chip gray">Kart ${flashIndex+1} / ${pool.length}</span>
+        <span class="chip yellow">${item.case || '—'}</span>
+        ${item.prep ? `<span class="chip blue">Präposition: ${item.prep}</span>` : ''}
+      </div>
+      <div class="example">${item.group || 'Genel kategori'}</div>
+    </div>
+  `;
+}
+renderFlash();
+el('#flipBtn').addEventListener('click', ()=>{ flashBack=!flashBack; renderFlash(); });
+el('#nextFlash').addEventListener('click', ()=>{ flashBack=false; flashIndex++; renderFlash(); });
+el('#prevFlash').addEventListener('click', ()=>{ flashBack=false; flashIndex=Math.max(0,flashIndex-1); renderFlash(); });
+
+function randomFrom(arr){ return arr[Math.floor(Math.random()*arr.length)] }
+function shuffle(arr){ return [...arr].sort(()=>Math.random()-0.5) }
+
+function generateQuiz(){
+  const pool = allEntries.filter(x=> x.type==='verb' || x.type==='adjective' || x.type==='noun' || x.type==='special' || x.type==='irregular');
+  const item = randomFrom(pool);
+  let question = {};
+  if(item.type==='irregular'){
+    const choices = shuffle([
+      item.praeteritum,
+      ...shuffle(irregularVerbs.filter(v=>v.word!==item.word).slice(0,3).map(v=>v.praeteritum))
+    ]).slice(0,4);
+    question = {
+      prompt:`<b>${item.word}</b> fiilinin <b>Präteritum</b> formu hangisi?`,
+      answer:item.praeteritum,
+      choices
+    };
+  } else if(item.prep){
+    const sameCase = lexicalData.filter(x=>x.prep && x.word!==item.word).map(x=>x.prep);
+    const common = ['auf','für','gegen','über','um','mit','nach','von','vor','zu','an','in'];
+    const choices = shuffle(Array.from(new Set([item.prep, ...shuffle(common.concat(sameCase)).slice(0,6)]))).slice(0,4);
+    if(!choices.includes(item.prep)) choices[0] = item.prep;
+    question = {
+      prompt:`<b>${item.word}</b> hangi edatla kullanılıyor?`,
+      answer:item.prep,
+      choices: shuffle(choices)
+    };
+  } else {
+    const allCases = ['Dativ','Akkusativ','Genitiv'];
+    question = {
+      prompt:`<b>${item.word}</b> yapısı en çok hangi kasusla ilişkilidir?`,
+      answer:item.case,
+      choices: shuffle(Array.from(new Set([item.case, ...allCases]))).slice(0,4)
+    };
+  }
+  currentQuiz = question;
+  renderQuiz();
+}
+function renderQuiz(){
+  if(!currentQuiz) return;
+  el('#quizBox').innerHTML = `
+    <div class="item">
+      <div class="bigword" style="font-size:24px">${currentQuiz.prompt}</div>
+      <div id="quizChoices">
+        ${currentQuiz.choices.map(c=>`<div class="quiz-choice" data-choice="${String(c).replaceAll('"','&quot;')}">${c}</div>`).join('')}
+      </div>
+    </div>
+  `;
+  els('.quiz-choice').forEach(ch=> ch.addEventListener('click', ()=>{
+    if(ch.dataset.done) return;
+    const val = ch.getAttribute('data-choice');
+    const ok = val === currentQuiz.answer;
+    quizAsked++;
+    if(ok){ quizScore++; ch.classList.add('correct'); }
+    else{
+      ch.classList.add('wrong');
+      els('.quiz-choice').find(x=>x.getAttribute('data-choice')===currentQuiz.answer)?.classList.add('correct');
+    }
+    els('.quiz-choice').forEach(x=>x.dataset.done='1');
+    el('#quizScore').textContent = quizScore;
+    el('#quizAsked').textContent = quizAsked;
+    el('#quizProgress').style.width = ((quizAsked ? (quizScore/quizAsked)*100 : 0)) + '%';
+  }));
+}
+generateQuiz();
+el('#newQuizBtn').addEventListener('click', generateQuiz);
+el('#resetQuizBtn').addEventListener('click', ()=>{
+  quizScore = 0; quizAsked = 0;
+  el('#quizScore').textContent = 0; el('#quizAsked').textContent = 0; el('#quizProgress').style.width='0%';
+  generateQuiz();
+});
+
+const subjects = ['Ich','Du','Er','Sie','Wir','Sie (pl.)'];
+const sbVerbs = [
+  {label:'interessieren + für', template:(s,o)=>`${s} interessiere${s==='Ich'?'':'n'} mich für ${o}.`, explain:'für + Akkusativ: ilgi alanı'},
+  {label:'freuen + auf', template:(s,o)=>`${s} freue${s==='Ich'?'':'n'} mich auf ${o}.`, explain:'auf + Akkusativ: gelecekte beklenen şey'},
+  {label:'freuen + über', template:(s,o)=>`${s} freue${s==='Ich'?'':'n'} mich über ${o}.`, explain:'über + Akkusativ: mevcut/olmuş bir şey'},
+  {label:'warten + auf', template:(s,o)=>`${s} warte${s==='Ich'?'':'n'} auf ${o}.`, explain:'auf + Akkusativ: beklenen nesne/kişi'},
+  {label:'träumen + von', template:(s,o)=>`${s} träume${s==='Ich'?'':'n'} von ${o}.`, explain:'von + Dativ: hayal / konu'},
+  {label:'sprechen + über', template:(s,o)=>`${s} spreche${s==='Ich'?'':'n'} über ${o}.`, explain:'über + Akkusativ: konu hakkında konuşma'},
+  {label:'sprechen + mit', template:(s,o)=>`${s} spreche${s==='Ich'?'':'n'} mit ${o}.`, explain:'mit + Dativ: konuşulan partner'},
+  {label:'kämpfen + für', template:(s,o)=>`${s} kämpfe${s==='Ich'?'':'n'} für ${o}.`, explain:'für + Akkusativ: lehine mücadele'},
+  {label:'kämpfen + gegen', template:(s,o)=>`${s} kämpfe${s==='Ich'?'':'n'} gegen ${o}.`, explain:'gegen + Akkusativ: karşı mücadele'},
+  {label:'sich kümmern + um', template:(s,o)=>`${s} kümmere${s==='Ich'?'':'n'} mich um ${o}.`, explain:'um + Akkusativ: ilgilenilen nesne/kişi'},
+  {label:'denken + an', template:(s,o)=>`${s} denke${s==='Ich'?'':'n'} an ${o}.`, explain:'an + Akkusativ: zihinsel yönelim'},
+  {label:'teilnehmen + an', template:(s,o)=>`${s} nehme${s==='Ich'?'':'n'} an ${o} teil.`, explain:'an + Dativ: katılım'},
+  {label:'helfen (Dativ)', template:(s,o)=>`${s} helfe${s==='Ich'?'':'n'} ${o}.`, explain:'Dativ isteyen fiil'},
+  {label:'gefallen (Dativ)', template:(s,o)=>`${o} gefällt ${s==='Ich'?'mir':s==='Du'?'dir':s==='Er'?'ihm':s==='Sie'?'ihr':s==='Wir'?'uns':'ihnen'}.`, explain:'Hoş gelen şey özne olur; kişi Dativ olur.'}
+];
+const extras = ['heute','morgen','in der Schule','bei der Arbeit','seit einem Jahr','mit großer Freude','leider','wahrscheinlich','im Alltag'];
+
+function initBuilder(){
+  el('#sbSubject').innerHTML = subjects.map(s=>`<option>${s}</option>`).join('');
+  el('#sbVerb').innerHTML = sbVerbs.map((v,i)=>`<option value="${i}">${v.label}</option>`).join('');
+  el('#sbExtra').innerHTML = extras.map(x=>`<option>${x}</option>`).join('');
+  const patterns = lexicalData.filter(x=>x.prep).slice(0,36);
+  el('#patternList').innerHTML = patterns.map(p=>`
+    <div class="item">
+      <div class="bigword" style="font-size:22px">${p.word} + ${p.prep}</div>
+      <div class="chips">
+        <span class="chip gray">${p.group}</span>
+        <span class="chip yellow">${p.case}</span>
+      </div>
+      <div class="example"><b>Anlam:</b> ${p.meaning}<br><b>Örnek:</b> ${p.example}</div>
+    </div>
+  `).join('');
+}
+initBuilder();
+
+el('#buildBtn').addEventListener('click', ()=>{
+  const s = el('#sbSubject').value;
+  const v = sbVerbs[+el('#sbVerb').value];
+  const o = el('#sbObject').value.trim() || 'das Thema';
+  const t = el('#sbTime').value.trim();
+  const p = el('#sbPlace').value.trim();
+  const e = el('#sbExtra').value;
+  let sentence = v.template(s,o);
+  let additions = [e,t,p].filter(Boolean).join(' ');
+  if(additions) sentence = sentence.replace(/\.$/,'') + ' ' + additions + '.';
+  el('#sentenceOut').textContent = sentence;
+  el('#sentenceExplain').innerHTML = `<b>Yapı mantığı:</b> ${v.explain}. <b>Not:</b> Kendi örneğinde artikel ve kasus uyumunu ayrıca kontrol et.`;
+});
+</script>
+</body>
+</html>
